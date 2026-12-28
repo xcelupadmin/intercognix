@@ -35,6 +35,18 @@
       "name": "Intercognix",
       "url": "https://intercognix.com/",
       "logo": "https://intercognix.com/intercognix-mark-2x.png"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "The Untapped Potential of Human Knowledge",
+      "description": "A conversation between a host and the founder of Intercognix on the origin of the idea, hidden connections among things already known, the scaling of criticism, early investigations, and the vision of shared discovery.",
+      "thumbnailUrl": "https://intercognix.com/intercognix-overview-poster.jpg",
+      "uploadDate": "2026-12-28",
+      "duration": "PT5M26S",
+      "contentUrl": "https://intercognix.com/intercognix-overview.mp4",
+      "embedUrl": "https://intercognix.com/#conversation",
+      "isFamilyFriendly": true,
+      "inLanguage": "en"
     }
   ]
 }
@@ -90,6 +102,11 @@
   @media(max-width:640px){.running-head .mark img{height:1.3rem;margin-right:.4rem}}
   .running-head nav a{border:none;color:var(--ink-faded);margin-left:1.4rem;font-style:italic}
   .running-head nav a:hover{color:var(--red-ink)}
+  @media(max-width:780px){
+    .running-head{flex-wrap:wrap;row-gap:.45rem}
+    .running-head nav{margin-left:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;row-gap:.2rem}
+    .running-head nav a{margin-left:1rem}
+  }
 
   /* ---------- title page ---------- */
   .titlepage{
@@ -178,6 +195,43 @@
   figure.plate figcaption{
     margin-top:1rem;font-size:.95rem;color:var(--ink-faded);font-style:italic;
   }
+
+  /* ---------- plate II: the conversation ---------- */
+  figure.plate-video{padding-top:3.2rem;border-top:1px solid var(--rule-soft);scroll-margin-top:1.2rem}
+  @media(max-width:780px){
+    figure.plate-video .plate-lead{font-size:1rem}
+    .chapters{font-size:.88rem}
+    .chapters button{font-size:.88rem}
+  }
+  figure.plate-video .plate-lead{
+    max-width:38rem;margin:0 auto 1.5rem;
+    font-size:1.05rem;font-style:italic;color:var(--ink-faded);
+    text-align:left;
+  }
+  figure.plate-video .frame{background:#12151c}
+  figure.plate-video video{
+    width:100%;height:auto;display:block;
+    aspect-ratio:16/9;
+    background:#12151c;
+  }
+  figure.plate-video figcaption cite{font-style:italic}
+  .chapters{
+    margin:1.05rem auto 0;max-width:42rem;
+    font-size:.92rem;line-height:1.7;
+    font-style:italic;color:var(--ink-faded);
+  }
+  .chapters .ch-label{
+    display:block;margin-bottom:.25rem;
+    font-variant:small-caps;letter-spacing:.08em;font-style:normal;
+    font-size:.82rem;color:var(--red-ink);
+  }
+  .chapters button{
+    font-family:'EB Garamond',Georgia,serif;font-size:.92rem;font-style:italic;
+    color:var(--red-ink);background:none;border:none;cursor:pointer;
+    border-bottom:1px solid rgba(140,59,36,.4);padding:0;
+  }
+  .chapters button:hover{border-color:var(--red-ink)}
+  .chapters .sep{margin:0 .4rem;color:var(--ink-faded);font-style:normal}
 
   /* ---------- figure diagram ---------- */
   .figure-block{
@@ -478,6 +532,7 @@
   <a class="mark" href="#top"><img src="intercognix-mark.png" width="173" height="96" alt="">Intercognix</a>
   <nav>
     <a href="#idea">the idea</a>
+    <a href="#conversation">a conversation</a>
     <a href="#word">the word</a>
     <a href="#practice">the practice</a>
     <a href="specimens.html">the catalogue</a>
@@ -522,6 +577,27 @@
       <p class="main"><em>What is in there that nobody knows to ask about?</em> Every prompt we type is bounded by our own imagination. We have built extraordinary machines for answering questions, and barely begun building machines that discover questions which do not yet exist.</p>
     </div>
   </section>
+
+  <!-- PLATE II: A CONVERSATION -->
+  <figure class="plate plate-video" id="conversation">
+    <p class="plate-lead">The folio may be read. It may also be heard. What follows is a conversation of five minutes and twenty-six seconds — a host and the founder of Intercognix, on the origin of the idea, the connections hidden between disciplines, and the scrutiny a candidate must survive.</p>
+    <div class="frame">
+      <video id="overviewVideo" controls playsinline webkit-playsinline preload="metadata" poster="intercognix-overview-poster.jpg" width="1920" height="1080" aria-labelledby="conversationCaption">
+        <source src="intercognix-overview.mp4" type="video/mp4">
+        Your browser cannot play this conversation. <a href="intercognix-overview.mp4">Download the video</a> (5:26).
+      </video>
+    </div>
+    <figcaption id="conversationCaption">Plate II. — <cite>The Untapped Potential of Human Knowledge</cite>. A conversation, 5:26.</figcaption>
+    <nav class="chapters" aria-label="Chapters of the conversation">
+      <span class="ch-label">Chapters</span>
+      <button type="button" data-t="7" aria-label="Play from 0:07, The Origin">0:07 The Origin</button><span class="sep">·</span>
+      <button type="button" data-t="64" aria-label="Play from 1:04, Hidden Connections">1:04 Hidden Connections</button><span class="sep">·</span>
+      <button type="button" data-t="121" aria-label="Play from 2:01, Scaling Criticism">2:01 Scaling Criticism</button><span class="sep">·</span>
+      <button type="button" data-t="200" aria-label="Play from 3:20, Shared Discovery">3:20 Shared Discovery</button><span class="sep">·</span>
+      <button type="button" data-t="222" aria-label="Play from 3:42, Early Investigations">3:42 Early Investigations</button><span class="sep">·</span>
+      <button type="button" data-t="257" aria-label="Play from 4:17, The Vision">4:17 The Vision</button>
+    </nav>
+  </figure>
 
   <!-- II. THE SHAPE -->
   <section>
@@ -1033,7 +1109,7 @@
   <div class="colophon">
     <p><span class="coined">Intercognix was coined by Jay Gontu, 2026.</span> This folio is its record.</p>
     <p>© 2026 Intercognix · Every specimen remains a candidate until validated.</p>
-    <p class="links"><a href="https://app.intercognix.com/">Run an expedition</a> &nbsp;·&nbsp; <a href="specimens.html">The Intercognix Catalogue</a> &nbsp;·&nbsp; <a href="#" rel="me">Read the original essay</a> &nbsp;·&nbsp; <a href="#" rel="me">Write to the author on LinkedIn</a></p>
+    <p class="links"><a href="https://app.intercognix.com/">Run an expedition</a> &nbsp;·&nbsp; <a href="specimens.html">The Intercognix Catalogue</a> &nbsp;·&nbsp; <a href="#conversation">Hear the conversation</a> &nbsp;·&nbsp; <a href="#" rel="me">Read the original essay</a> &nbsp;·&nbsp; <a href="#" rel="me">Write to the author on LinkedIn</a></p>
   </div>
 </footer>
 
@@ -1075,6 +1151,28 @@
       btn.textContent = 'Select and copy above';
     }
   });
+</script>
+<script>
+  // Chapter jumps for the conversation: seek, then play from the chosen mark.
+  (function(){
+    var video = document.getElementById('overviewVideo');
+    var nav = document.querySelector('.chapters');
+    if (!video || !nav) return;
+    nav.addEventListener('click', function(e){
+      var btn = e.target.closest('button[data-t]');
+      if (!btn) return;
+      var t = Number(btn.getAttribute('data-t'));
+      if (!isFinite(t)) return;
+      var start = function(){
+        try { video.currentTime = t; } catch (err) {}
+        var play = video.play();
+        if (play && play.catch) play.catch(function(){});
+      };
+      if (video.readyState >= 1) start();
+      else video.addEventListener('loadedmetadata', start, { once: true });
+      video.focus();
+    });
+  })();
 </script>
 <script>
   // Circulate: builds share links from data-share-text + the canonical URL.
