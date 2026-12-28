@@ -12,7 +12,14 @@
 <meta property="og:description" content="An Intercognix candidate: what a sequence that resets a machine whose state nobody knows and a washout that is supposed to reset a body may share — and the question that becomes possible only when they are considered together.">
 <meta property="og:url" content="https://intercognix.com/intercognix-0030.html">
 <meta property="og:image" content="https://intercognix.com/intercognix-hero.jpg">
+<meta property="og:image:alt" content="A dark library corridor at night; a golden thread of light arcs between two glowing books.">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1072">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Word That Forgets the Start · Intercognix № 0030">
+<meta name="twitter:description" content="An Intercognix candidate: what a sequence that resets a machine whose state nobody knows and a washout that is supposed to reset a body may share — and the question that becomes possible only when they are considered together.">
+<meta name="twitter:image" content="https://intercognix.com/intercognix-hero.jpg">
+<meta name="theme-color" content="#efe6d0">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -95,6 +102,14 @@
   a{color:var(--red-ink);text-decoration:none;border-bottom:1px solid rgba(140,59,36,.4)}
   a:hover{border-color:var(--red-ink)}
   a:focus-visible,button:focus-visible{outline:2px solid var(--red-ink);outline-offset:3px}
+  .skip{
+    position:absolute;left:.8rem;top:.6rem;z-index:40;
+    padding:.35rem .7rem;background:var(--paper);color:var(--ink);
+    border:1px solid var(--ink);font-style:italic;
+    transform:translateY(-160%);
+  }
+  .skip:focus{transform:none}
+
   .sc{font-variant:small-caps;letter-spacing:.06em}
 
   /* ---------- intercognix identity strip ---------- */
@@ -123,9 +138,17 @@
   .running-head .back:hover{color:var(--red-ink)}
 
   /* title block with specimen stamp */
-  .running-head nav a{border:none;color:var(--ink-faded);margin-left:1.4rem;font-style:italic;font-size:.95rem}
+  .running-head nav a{border:none;color:var(--ink-faded);margin-left:1.25rem;font-style:italic;font-size:.95rem}
   .running-head nav a:hover{color:var(--red-ink)}
-  @media(max-width:640px){.running-head nav a{margin-left:.9rem}}
+  @media(max-width:780px){
+    .running-head{flex-wrap:wrap;align-items:flex-start;row-gap:.55rem}
+    .running-head nav{
+      margin-left:0;width:100%;
+      display:flex;flex-wrap:wrap;justify-content:flex-start;
+      gap:.15rem .95rem;
+    }
+    .running-head nav a{margin-left:0}
+  }
 
   .titleblock{
     max-width:64rem;margin:0 auto;position:relative;
@@ -256,15 +279,17 @@
   }
   .site-colophon .tag .w{font-family:'IM Fell English',serif;color:var(--ink);font-size:1.05rem}
   .site-colophon .legal{margin-top:.5rem;font-style:italic}
-  .site-colophon .f-links{margin-top:.8rem}
+  .site-colophon .f-links{margin-top:.8rem;display:flex;flex-wrap:wrap;gap:.3rem .15rem}
   /* ---------- circulate (share) ---------- */
   .circulate{
     max-width:64rem;margin:0 auto;
     padding:1.6rem clamp(1.25rem,4vw,2.5rem);
     border-top:1px solid var(--rule-soft);
     font-size:.98rem;color:var(--ink-faded);
+    display:flex;flex-wrap:wrap;align-items:baseline;
+    column-gap:.15rem;row-gap:.4rem;
   }
-  .circulate .c-label{font-style:italic;margin-right:.6rem}
+  .circulate .c-label{font-style:italic;margin-right:.55rem}
   .circulate a,.circulate button{
     font-family:'EB Garamond',serif;font-size:.98rem;
     color:var(--red-ink);background:none;border:none;cursor:pointer;
@@ -275,14 +300,17 @@
 </style>
 </head>
 <body>
+<a class="skip" href="#specimen">Skip to the specimen</a>
 
 <header class="running-head">
   <a class="mark" href="index.html"><img src="intercognix-mark.png" width="173" height="96" alt="">Intercognix</a>
-  <nav>
+  <nav aria-label="Folio sections">
+    <a href="index.html#conversation">a conversation</a>
     <a href="index.html#idea">the idea</a>
     <a href="index.html#word">the word</a>
     <a href="index.html#practice">the practice</a>
     <a href="specimens.html">the catalogue</a>
+    <a href="index.html#engine">the engine</a>
   </nav>
 </header>
 
@@ -290,7 +318,7 @@
   Part of the <span class="w">Intercognix Catalogue</span> — <em>the unknown between the known</em>. New here? <a href="index.html">Begin with the folio</a>.
 </aside>
 
-<main>
+<main id="specimen">
 
   <!-- TITLE -->
   <div class="titleblock">
@@ -438,8 +466,8 @@
   <p class="f-links">
     <a href="index.html">The folio</a> ·
     <a href="specimens.html">The Intercognix Catalogue</a> ·
-    <a href="#" rel="me">The original essay</a> ·
-    <a href="#" rel="me">LinkedIn</a>
+    <a href="index.html#conversation">The conversation</a> ·
+    <a href="https://app.intercognix.com/">Run an expedition</a>
   </p>
 </footer>
 

@@ -4,15 +4,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Intercognix — The Unknown Between the Known</title>
-<meta name="description" content="Intercognix: a candidate insight discoverable through previously unrecognized relationships among independently known things. A folio on the unknown between the known.">
+<meta name="description" content="Intercognix finds candidate insights in the relationships among things already known. Hypothesis generation and cross-domain discovery for researchers, university partners, and R&amp;D teams.">
 <link rel="canonical" href="https://intercognix.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Intercognix">
 <meta property="og:title" content="Intercognix — The Unknown Between the Known">
-<meta property="og:description" content="Intercognix: a candidate insight discoverable through previously unrecognized relationships among independently known things.">
+<meta property="og:description" content="Hypothesis generation and cross-domain insight discovery for researchers, university partners, and R&amp;D teams.">
 <meta property="og:url" content="https://intercognix.com/">
 <meta property="og:image" content="https://intercognix.com/intercognix-hero.jpg">
+<meta property="og:image:alt" content="A dark library corridor at night; a golden thread of light arcs between two glowing books.">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1072">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Intercognix — The Unknown Between the Known">
+<meta name="twitter:description" content="Hypothesis generation and cross-domain insight discovery for researchers, university partners, and R&amp;D teams.">
+<meta name="twitter:image" content="https://intercognix.com/intercognix-hero.jpg">
+<meta name="theme-color" content="#efe6d0">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -71,6 +78,7 @@
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   body{
     background:
       radial-gradient(ellipse 120% 90% at 50% 0%, rgba(255,250,235,.55), transparent 60%),
@@ -84,14 +92,21 @@
   ::selection{background:var(--gold);color:var(--paper)}
   a{color:var(--red-ink);text-decoration:none;border-bottom:1px solid rgba(140,59,36,.4)}
   a:hover{border-color:var(--red-ink)}
-  a:focus-visible,button:focus-visible{outline:2px solid var(--red-ink);outline-offset:3px}
+  a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid var(--red-ink);outline-offset:3px}
   .sc{font-variant:small-caps;letter-spacing:.06em}
+  .skip{
+    position:absolute;left:.8rem;top:.6rem;z-index:40;
+    padding:.35rem .7rem;background:var(--paper);color:var(--ink);
+    border:1px solid var(--ink);font-style:italic;
+    transform:translateY(-160%);
+  }
+  .skip:focus{transform:none}
 
   /* ---------- running head ---------- */
   .running-head{
     display:flex;justify-content:space-between;align-items:baseline;
     max-width:64rem;margin:0 auto;
-    padding:1.4rem clamp(1.25rem,4vw,2.5rem) 1rem;
+    padding:1.15rem clamp(1.25rem,4vw,2.5rem) .85rem;
     border-bottom:1px solid var(--rule);
     font-size:.95rem;color:var(--ink-faded);
   }
@@ -100,22 +115,27 @@
   .running-head nav a{white-space:nowrap}
   .running-head .mark img{height:1.6rem;width:auto;vertical-align:middle;margin:-.15rem .55rem 0 0}
   @media(max-width:640px){.running-head .mark img{height:1.3rem;margin-right:.4rem}}
-  .running-head nav a{border:none;color:var(--ink-faded);margin-left:1.4rem;font-style:italic}
-  .running-head nav a:hover{color:var(--red-ink)}
+  .running-head nav a{border:none;color:var(--ink-faded);margin-left:1.25rem;font-style:italic}
+  .running-head nav a:hover,.running-head nav a[aria-current="true"]{color:var(--red-ink)}
+  .running-head nav a[aria-current="true"]{border-bottom:1px solid rgba(140,59,36,.45)}
   @media(max-width:780px){
-    .running-head{flex-wrap:wrap;row-gap:.45rem}
-    .running-head nav{margin-left:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;row-gap:.2rem}
-    .running-head nav a{margin-left:1rem}
+    .running-head{flex-wrap:wrap;align-items:flex-start;row-gap:.55rem;padding-top:.95rem}
+    .running-head nav{
+      margin-left:0;width:100%;
+      display:flex;flex-wrap:wrap;justify-content:flex-start;
+      gap:.15rem .95rem;
+    }
+    .running-head nav a{margin-left:0}
   }
 
   /* ---------- title page ---------- */
   .titlepage{
     max-width:64rem;margin:0 auto;
-    padding:clamp(3rem,8vh,6rem) clamp(1.25rem,4vw,2.5rem) 3.5rem;
+    padding:clamp(1.5rem,3.6vh,2.6rem) clamp(1.25rem,4vw,2.5rem) 1.35rem;
   }
   .titlepage .device{
-    display:block;height:clamp(3.2rem,7vw,4.4rem);width:auto;
-    margin:0 0 1.5rem -.15rem;
+    display:block;height:clamp(2.3rem,5vw,3.1rem);width:auto;
+    margin:0 0 .85rem -.15rem;
   }
   .titlepage .catalogue-no{
     font-size:.9rem;color:var(--ink-faded);font-style:italic;
@@ -123,21 +143,30 @@
   .titlepage h1{
     font-family:'IM Fell English',serif;
     font-weight:400;
-    font-size:clamp(2.6rem,7vw,5.2rem);
+    font-size:clamp(2.15rem,5.6vw,4.15rem);
     line-height:1.08;
     max-width:14ch;
-    margin-top:1.2rem;
+    margin-top:.7rem;
   }
   .titlepage .subtitle{
-    margin-top:1.6rem;max-width:44ch;
-    font-size:clamp(1.1rem,1.8vw,1.3rem);
+    margin-top:1rem;max-width:46ch;
+    font-size:clamp(1.05rem,1.7vw,1.22rem);
     font-style:italic;color:var(--ink-faded);
   }
+  .titlepage .dek{
+    margin-top:.85rem;max-width:48ch;
+    font-size:1.05rem;color:var(--ink);
+  }
+  .opening-actions{
+    margin-top:1.05rem;
+    font-style:italic;font-size:1.02rem;
+  }
+  .opening-actions .sep{margin:0 .45rem;color:var(--ink-faded);font-style:normal}
   .imprint{
-    margin-top:2.6rem;padding-top:1.1rem;
+    margin-top:1.15rem;padding-top:.75rem;
     border-top:3px double var(--rule);
     display:inline-block;
-    font-size:.95rem;color:var(--ink-faded);
+    font-size:.92rem;color:var(--ink-faded);
   }
 
   /* ---------- folio sections: margin + main ---------- */
@@ -191,13 +220,17 @@
     padding:0;line-height:0;
     background:var(--ink);
   }
-  figure.plate img{width:100%;height:auto;display:block}
+  figure.plate img,figure.plate picture{width:100%;height:auto;display:block}
   figure.plate figcaption{
     margin-top:1rem;font-size:.95rem;color:var(--ink-faded);font-style:italic;
   }
+  figure.plate-corridor{padding-top:.4rem}
 
-  /* ---------- plate II: the conversation ---------- */
-  figure.plate-video{padding-top:3.2rem;border-top:1px solid var(--rule-soft);scroll-margin-top:1.2rem}
+  /* ---------- plate I: the conversation ---------- */
+  figure.plate-video{
+    padding-top:.35rem;padding-bottom:2.4rem;
+    scroll-margin-top:1.2rem;
+  }
   @media(max-width:780px){
     figure.plate-video .plate-lead{font-size:1rem}
     .chapters{
@@ -214,8 +247,8 @@
     }
   }
   figure.plate-video .plate-lead{
-    max-width:38rem;margin:0 auto 1.5rem;
-    font-size:1.05rem;font-style:italic;color:var(--ink-faded);
+    max-width:40rem;margin:0 auto 1.05rem;
+    font-size:1.02rem;font-style:italic;color:var(--ink-faded);
     text-align:left;
   }
   figure.plate-video .frame{background:#12151c}
@@ -224,6 +257,7 @@
     aspect-ratio:16/9;
     background:#12151c;
   }
+  figure.plate-video.is-seeking .frame{outline-color:var(--red-ink)}
   figure.plate-video figcaption cite{font-style:italic}
   .chapters{
     margin:1.05rem auto 0;max-width:42rem;
@@ -242,6 +276,8 @@
   }
   .chapters button span{border-bottom:1px solid rgba(140,59,36,.4)}
   .chapters button:hover span{border-color:var(--red-ink)}
+  .chapters button[aria-current="true"]{color:var(--ink);font-style:normal}
+  .chapters button[aria-current="true"] span{border-color:var(--ink)}
   .chapters .sep{margin:0 .4rem;color:var(--ink-faded);font-style:normal}
 
   /* ---------- figure diagram ---------- */
@@ -374,7 +410,10 @@
     margin-right:.7rem;
   }
   .specimen-entry .spec-title{font-family:'IM Fell English',serif;font-size:1.25rem}
-  .specimen-entry .spec-desc{display:block;margin-top:.35rem;color:var(--ink-faded);font-size:1rem}
+  .specimen-entry .spec-desc{
+    display:-webkit-box;margin-top:.35rem;color:var(--ink-faded);font-size:1rem;
+    -webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;
+  }
   .specimen-entry .spec-status{
     display:inline-block;margin-top:.6rem;
     font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;
@@ -498,7 +537,10 @@
     background:rgba(255,250,235,.5);
   }
   .spec-rail .specimen-entry .spec-title{font-size:1.02rem}
-  .spec-rail .specimen-entry .spec-desc{font-size:.88rem;margin-top:.25rem}
+  .spec-rail .specimen-entry .spec-desc{
+    font-size:.88rem;margin-top:.25rem;
+    -webkit-line-clamp:3;
+  }
   .spec-rail .specimen-entry .spec-status{font-size:.68rem;margin-top:.45rem;padding:.1rem .45rem}
   .spec-rail .rail-all{
     display:block;margin-top:.9rem;
@@ -519,31 +561,35 @@
     font-style:italic;max-width:44rem;
   }
   .colophon .coined{color:var(--ink);font-style:normal}
-  .colophon .links{margin-top:.6rem}
+  .colophon .links{margin-top:.6rem;display:flex;flex-wrap:wrap;gap:.35rem .15rem;align-items:baseline}
+  .colophon .links .sep{margin:0 .4rem;color:var(--ink-faded);font-style:normal}
   /* ---------- circulate (share) ---------- */
   .circulate{
     max-width:64rem;margin:0 auto;
     padding:1.6rem clamp(1.25rem,4vw,2.5rem);
     border-top:1px solid var(--rule-soft);
     font-size:.98rem;color:var(--ink-faded);
+    display:flex;flex-wrap:wrap;align-items:baseline;
+    column-gap:.15rem;row-gap:.4rem;
   }
-  .circulate .c-label{font-style:italic;margin-right:.6rem}
+  .circulate .c-label{font-style:italic;margin-right:.55rem}
   .circulate a,.circulate button{
     font-family:'EB Garamond',serif;font-size:.98rem;
     color:var(--red-ink);background:none;border:none;cursor:pointer;
     border-bottom:1px solid rgba(140,59,36,.4);padding:0;
   }
   .circulate a:hover,.circulate button:hover{border-color:var(--red-ink)}
-  .circulate .sep{margin:0 .45rem;color:var(--ink-faded)}
+  .circulate .sep{margin:0 .4rem;color:var(--ink-faded)}
 </style>
 </head>
 <body>
+<a class="skip" href="#top">Skip to the folio</a>
 
 <header class="running-head">
   <a class="mark" href="#top"><img src="intercognix-mark.png" width="173" height="96" alt="">Intercognix</a>
-  <nav>
-    <a href="#idea">the idea</a>
+  <nav aria-label="Folio sections">
     <a href="#conversation">a conversation</a>
+    <a href="#idea">the idea</a>
     <a href="#word">the word</a>
     <a href="#practice">the practice</a>
     <a href="specimens.html">the catalogue</a>
@@ -559,15 +605,33 @@
     <p class="catalogue-no">Entered into the catalogue of human knowledge, anno 2026 · Folio the First</p>
     <h1>The Unknown Between the&nbsp;Known</h1>
     <p class="subtitle">Being an account of a territory that appears on no map — the space between things humanity has already written down — and of the word coined to name what is found there.</p>
+    <p class="dek">Hypothesis generation and cross-domain insight discovery for researchers, university partners, and R&amp;D teams.</p>
+    <p class="opening-actions">
+      <a href="specimens.html">Consult the catalogue</a><span class="sep">·</span>
+      <a href="https://app.intercognix.com/">Run an expedition</a>
+    </p>
     <p class="imprint sc">intercognix.com · a folio in one part</p>
   </div>
 
-  <!-- PLATE -->
-  <figure class="plate">
+  <!-- PLATE I: A CONVERSATION -->
+  <figure class="plate plate-video" id="conversation">
+    <p class="plate-lead">The folio may be read. It may also be heard. What follows is a conversation of five minutes and forty-eight seconds — a host and the founder of Intercognix, on the origin of the idea, the connections hidden between disciplines, and the scrutiny a candidate must survive.</p>
     <div class="frame">
-      <img src="intercognix-hero.jpg" alt="A dark library corridor at night; a golden thread of light arcs between two glowing books on opposite shelves.">
+      <video id="overviewVideo" controls playsinline webkit-playsinline preload="metadata" poster="intercognix-overview-poster.jpg" width="1920" height="1080" aria-labelledby="conversationCaption">
+        <source src="intercognix-overview.mp4" type="video/mp4">
+        Your browser cannot play this conversation. <a href="intercognix-overview.mp4">Download the video</a> (5:48).
+      </video>
     </div>
-    <figcaption>Plate I. — The unlit corridor. Two known things, and the bridge nobody had seen.</figcaption>
+    <figcaption id="conversationCaption">Plate I. — <cite>The Untapped Potential of Human Knowledge</cite>. A conversation, 5:48.</figcaption>
+    <nav class="chapters" aria-label="Chapters of the conversation">
+      <span class="ch-label">Chapters</span>
+      <button type="button" data-t="7" aria-label="Play from 0:07, The Origin"><span>0:07 The Origin</span></button><span class="sep">·</span>
+      <button type="button" data-t="68" aria-label="Play from 1:08, Hidden Connections"><span>1:08 Hidden Connections</span></button><span class="sep">·</span>
+      <button type="button" data-t="127" aria-label="Play from 2:07, Scaling Criticism"><span>2:07 Scaling Criticism</span></button><span class="sep">·</span>
+      <button type="button" data-t="212" aria-label="Play from 3:32, Shared Discovery"><span>3:32 Shared Discovery</span></button><span class="sep">·</span>
+      <button type="button" data-t="235" aria-label="Play from 3:55, Early Investigations"><span>3:55 Early Investigations</span></button><span class="sep">·</span>
+      <button type="button" data-t="275" aria-label="Play from 4:35, The Vision"><span>4:35 The Vision</span></button>
+    </nav>
   </figure>
 
   <!-- I. THE LIBRARY -->
@@ -589,25 +653,15 @@
     </div>
   </section>
 
-  <!-- PLATE II: A CONVERSATION -->
-  <figure class="plate plate-video" id="conversation">
-    <p class="plate-lead">The folio may be read. It may also be heard. What follows is a conversation of five minutes and forty-eight seconds — a host and the founder of Intercognix, on the origin of the idea, the connections hidden between disciplines, and the scrutiny a candidate must survive.</p>
+  <!-- PLATE II: THE CORRIDOR -->
+  <figure class="plate plate-corridor">
     <div class="frame">
-      <video id="overviewVideo" controls playsinline webkit-playsinline preload="metadata" poster="intercognix-overview-poster.jpg" width="1920" height="1080" aria-labelledby="conversationCaption">
-        <source src="intercognix-overview.mp4" type="video/mp4">
-        Your browser cannot play this conversation. <a href="intercognix-overview.mp4">Download the video</a> (5:48).
-      </video>
+      <picture>
+        <source media="(max-width:780px)" srcset="intercognix-hero-mobile.jpg" width="960" height="536">
+        <img src="intercognix-hero.jpg" width="1920" height="1072" alt="A dark library corridor at night; a golden thread of light arcs between two glowing books on opposite shelves." loading="lazy" decoding="async">
+      </picture>
     </div>
-    <figcaption id="conversationCaption">Plate II. — <cite>The Untapped Potential of Human Knowledge</cite>. A conversation, 5:48.</figcaption>
-    <nav class="chapters" aria-label="Chapters of the conversation">
-      <span class="ch-label">Chapters</span>
-      <button type="button" data-t="7" aria-label="Play from 0:07, The Origin"><span>0:07 The Origin</span></button><span class="sep">·</span>
-      <button type="button" data-t="68" aria-label="Play from 1:08, Hidden Connections"><span>1:08 Hidden Connections</span></button><span class="sep">·</span>
-      <button type="button" data-t="127" aria-label="Play from 2:07, Scaling Criticism"><span>2:07 Scaling Criticism</span></button><span class="sep">·</span>
-      <button type="button" data-t="212" aria-label="Play from 3:32, Shared Discovery"><span>3:32 Shared Discovery</span></button><span class="sep">·</span>
-      <button type="button" data-t="235" aria-label="Play from 3:55, Early Investigations"><span>3:55 Early Investigations</span></button><span class="sep">·</span>
-      <button type="button" data-t="275" aria-label="Play from 4:35, The Vision"><span>4:35 The Vision</span></button>
-    </nav>
+    <figcaption>Plate II. — The unlit corridor. Two known things, and the bridge nobody had seen.</figcaption>
   </figure>
 
   <!-- II. THE SHAPE -->
@@ -696,8 +750,8 @@
   <!-- V. THE SPECIMENS -->
   <!-- Scale note: THIS list is the single source for both the bottom section
        (narrow screens) and the right-hand specimen rail (wide screens) — the
-       rail copies these entries automatically. Keep the NEWEST entries here,
-       up to about 8; the complete, searchable catalogue lives in specimens.html.
+       rail copies these entries automatically. Keep the NEWEST eight entries here;
+       the complete, searchable catalogue lives in specimens.html.
        When a new candidate is added: (1) add its row in specimens.html,
        (2) add its card at the TOP of this list, trimming the oldest past 8. -->
   <section id="specimens">
@@ -705,7 +759,7 @@
       <h2><span class="numeral">V.</span>The Specimens</h2>
 
       <p class="margin-note">the catalogue grows; every entry remains a candidate until scrutiny says otherwise</p>
-      <p class="main">The practice above produces candidates, and candidates are recorded. Each specimen is entered with its two halls, its bridge, and the test that could break it. The most recent entries follow; the complete catalogue is kept separately, and it is built to grow.</p>
+      <p class="main">The practice above produces candidates, and candidates are recorded. Each specimen is entered with its two halls, its bridge, and the test that could break it. The eight most recent entries follow; the complete catalogue is kept separately, and it is built to grow.</p>
 
       <div class="specimen-list">
         <a class="specimen-entry" href="intercognix-0055.html">
@@ -756,293 +810,12 @@
           <span class="spec-desc">What the thermal budget of a semiconductor process flow, which forces a fabrication line to take its hottest steps first because nothing later restores a tolerance already spent, and the optimisation of a chemical series, which takes its objectives in order of importance and finds itself locked out of the properties it left until last, may share &mdash; and why the order of objectives may be fixed by the latitude each one requires rather than by which of them matters most.</span>
           <span class="spec-status">candidate &#183; unvalidated</span>
         </a>
+
         <a class="specimen-entry" href="intercognix-0048.html">
           <span class="spec-no">Intercognix &#8470; 0048</span>
           <span class="spec-title">The Count the Catalogue Cannot Give</span>
           <span class="spec-desc">What the measurement of identification-set fairness, in which the number of genuine alternatives a set offered is read not from its catalogue but from the choices of participants given the selecting description and denied the answer &mdash; the mock-witness procedure behind the functional size of Wells, Leippe and Ostrom and the effective size of Malpass, on which a set of six members can be functioning as two &mdash; and the primary screening hit, whose weight is quoted against a deck of a million compounds while the target-free run that could say how many of them the readout would ever select is used only to strike compounds off, may share: a selection is worth the alternatives it declined, that number belongs to readout and set jointly and so appears in no catalogue of contents, and the one experiment that reports it has already been paid for and its informative part discarded.</span>
           <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0047.html">
-          <span class="spec-no">Intercognix &#8470; 0047</span>
-          <span class="spec-title">The Tie No Sweetening Breaks</span>
-          <span class="spec-desc">What the small-improvement argument, on which a pair that survives a slight improvement to one of its members cannot have been equal &mdash; so that the tie is either a fourth value relation or, as the epistemicist replies, plain ignorance of a determinate fact, a dispute the examples cannot settle because a thought experiment cannot be re-run with more care &mdash; and the lead-optimisation scorecard, which ranks compounds by combining properties in unrelated units through exchange rates set by convention and, in one flagship index, chosen from 390,625 combinations by an entropy criterion that its own unweighted form matches, may share: a tie has two kinds, they present identical evidence from the inside, and they are separated from the outside by whether the sweetening needed to flip the preference shrinks as replicates are added or stays flat &mdash; so a series may partition into classes its own committed values cannot order, and a programme may be buying replicates against a quantity that does not respond to them.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0046.html">
-          <span class="spec-no">Intercognix &#8470; 0046</span>
-          <span class="spec-title">The Axiom the Theorem Gives Back</span>
-          <span class="spec-desc">What reverse mathematics, which measures a theorem not by proving it but by proving the set-existence axiom back from it inside a base system chosen to be too weak to prove either &mdash; so that strength is an equivalence over a declared base, and the collapse of hundreds of unrelated theorems onto five strengths was a finding nobody&rsquo;s definitions predicted &mdash; and the validation of a drug target, where a protein is called required because deleting, silencing or inhibiting it moved a readout in a cell line chosen for the robustness of that readout, may share: a verdict of necessity is a relation among a claim, a condition and a background, the reversal is a different experiment from the rescue, and a background chosen for robustness is one in which no reversal is available and every candidate looks alike; so the classes of equally strong targets a disease admits, rather than the length of its target list, may be what there is to count.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0045.html">
-          <span class="spec-no">Intercognix &#8470; 0045</span>
-          <span class="spec-title">The Point That Does Not Move</span>
-          <span class="spec-desc">What the isosbestic point, the wavelength at which every spectrum of a reacting solution passes through one value because each is a weighted average of the same two pure spectra and only the proportion is changing &mdash; read by chemists as a single clean process where it holds and as a third species where it drifts, and carrying no inference until a third curve passes through it &mdash; and the responder analysis of a clinical trial, where a line is drawn on the outcome scale by convention and the proportion beyond it reported for each arm, though the same means follow from every patient improving a little or a few a great deal, may share: curves that differ only in how many have passed from one fixed state to another must all cross at one point, any two arms cross somewhere and so show nothing, and three need not cross together; so a trial with two doses and a control may hold a test that a trial of one dose cannot, and where the arms share a crossing the responder&rsquo;s line may be the drug&rsquo;s own and not a custom.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0044.html">
-          <span class="spec-no">Intercognix &#8470; 0044</span>
-          <span class="spec-title">The Error That Balances</span>
-          <span class="spec-desc">What the trial balance, a check one number wide that is disturbed only by one-sided errors &mdash; the difference parked meanwhile in a suspense account that must be cleared to nil before the accounts close and never appears in them &mdash; and is blind by construction to omission, commission, principle, original entry, reversal and compensating pairs, and the readouts of a repeat-dose safety study, almost all of them aggregates in which an organ&rsquo;s compartments, or a substance&rsquo;s production and its clearance, enter with opposite signs, may share: an examination conducted through sums can raise only what moves one, so its blind set is fixed by the arithmetic rather than by precision or patience, and the unexplained findings it does produce report the detectable share and nothing about what cancelled; and because the body&rsquo;s regulation works to hold steady exactly the quantities the panels measure, the blindness may point where the injury is.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0043.html">
-          <span class="spec-no">Intercognix &#8470; 0043</span>
-          <span class="spec-title">The Finding That Cannot Cross</span>
-          <span class="spec-desc">What extradition, where a person is surrendered only for conduct both states have an offence for, so that a request against conduct the other code has no word for simply fails &mdash; which is neither an acquittal nor an examination &mdash; and is afterwards triable only for the offence he crossed under, and the carrying of animal safety findings into clinical watching, where the measured overlap of the two vocabularies leaves between a third and two thirds of what a pathologist can record without any clinical counterpart, may share: a transfer between systems that built their categories separately is confined to the intersection, and every published figure for how well animal studies predict human harm is computed on matched pairs and therefore on the findings that had one; so the share of a safety package that cannot be said in the language the clinic watches in may be a number worth having before the first dose, and the register of where harm is found last.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0042.html">
-          <span class="spec-no">Intercognix &#8470; 0042</span>
-          <span class="spec-title">The Edge Every Latecomer Has</span>
-          <span class="spec-desc">What the theory of records, in which the <em>n</em>th draw from an unchanging source is the best so far with probability one in <em>n</em> whatever the source, new bests thin on a harmonic schedule, and an observation scored on several coordinates is beaten on all of them by some predecessor less and less often as coordinates are added, and a drug class that goes on filling with later entrants, each funded on a claim of differentiation, may share: the best arrives on a schedule the science does not set and the edge arrives almost regardless; so the fifth entrant&rsquo;s odds of being best in class may be one in five before a compound is made, its odds of being differentiated on four attributes four in five, and a count of new bests against that schedule the only reading of whether a crowded class has learnt anything.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0041.html">
-          <span class="spec-no">Intercognix &#8470; 0041</span>
-          <span class="spec-title">The Limit That Patience Cannot Pass</span>
-          <span class="spec-desc">What the confusion limit of a survey telescope, below which the faint sources are so numerous that several fall inside one beam and the instrument reports their sum, so that the floor stops falling however long the observation runs and is lowered only by a smaller beam &#8212; while the counts below the threshold remain readable in the histogram of the map without any single source being detected &#8212; and pooled screening in hit finding, where one number is read from a well of many compounds and everything under the line is written off as inactive, may share: a detection floor built out of the population being counted answers to resolution and never to patience; so the pool size that finds the most may be a computed quantity rather than a matter of throughput, and the remainder a screen discards may be the measurement of what the library is worth against that target.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0040.html">
-          <span class="spec-no">Intercognix &#8470; 0040</span>
-          <span class="spec-title">The Table That Chose the Champion</span>
-          <span class="spec-desc">What the decathlon scoring tables, which convert ten events with no common unit into one number by exchange rates fitted to what decathletes actually do, so that the curvature of the table decides whether a specialist or an all-rounder wins and a mark outside the calibrating population is priced by continuing the formula past the data, and the composite disease indices used as trial endpoints, whose fitted roots and logarithms were found to overstate remission under a drug that drives one component to the floor, may share: a fitted exchange rate is a price only inside the population it was fitted on, and a new mechanism is exactly the case the index was never calibrated for &#8212; so the disagreement an index will show under a new drug may be computable before the trial, from the calibration range and the transform&rsquo;s slope at its edge, and the choice of primary endpoint may have been choosing the winner&rsquo;s mechanism all along.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0039.html">
-          <span class="spec-no">Intercognix &#8470; 0039</span>
-          <span class="spec-title">The Judgment That Never Reached the Question</span>
-          <span class="spec-desc">What a court, which lets a defeat close a question only where that question was actually in contest, actually decided on the evidence, necessary to the outcome, and fought by a party with reason to fight it &#8212; and which refuses preclusive force to a ruling resting on two independent sufficient grounds &#8212; and a field that empties a whole target class after one landmark trial, may share: the reach of a defeat beyond its own case is set by what it was competent to settle and not by how large, costly or final it was; so the mechanisms most worth reopening may be systematically those closed by the failures that decided least, and a trial whose harm was later shown to be independent of the target may have settled nothing about it at all.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0038.html">
-          <span class="spec-no">Intercognix &#8470; 0038</span>
-          <span class="spec-title">The Ground That Fills In Behind You</span>
-          <span class="spec-desc">What a cave party hunting one invisible, arbitrarily fast fugitive, whose size is fixed by the width of the passages rather than by anything about the man, and who gain nothing whatever by giving cleared ground back, and a regimen against a disease that hides in anatomical refuges and moves between them, may share &#8212; and why holding four refuges that do not separate may be worse than holding two that do.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0037.html">
-          <span class="spec-no">Intercognix № 0037</span>
-          <span class="spec-title">The Clock That Starts When It Stops</span>
-          <span class="spec-desc">What a cooling rock, whose several mineral clocks each start only when that mineral stops exchanging its daughter isotope with its surroundings, at a temperature that depends on how fast the rock was cooling, and a patient whose markers of one disease each average it over a window set by their own turnover, may share &mdash; a recorder in exchange with a changing quantity reports it at a lag set jointly by its own exchange constant and by the rate of the change, so that two recorders of one quantity read at one instant disagree by its rate and agree only when it is at rest, a rate read with the lags held fixed understates the fastest movers, and a reset dates the last closing and not the origin; so a trial may be able to sort its patients into moving and resting at the door, from the samples it already draws, on a quantity no cut-point on either marker contains.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0036.html">
-          <span class="spec-no">Intercognix № 0036</span>
-          <span class="spec-title">The Seam the Picture Already Had</span>
-          <span class="spec-desc">What a fresco painter, whose plaster sets before the wall is finished and who therefore cuts each day&rsquo;s patch to end along a jaw or a sleeve, and a modified-release capsule whose separately manufactured populations of coated particles hand over somewhere along its intended release curve, may share &mdash; where an irreversible setting window forces a continuous work to be made in parts, a seam costs the discontinuity it introduces multiplied by the smoothness of the object where it falls, so that a seam laid on a discontinuity the object already had is absorbed and placement rather than count is the maker&rsquo;s variable; and whatever is finished after the window closes is held by an added binder rather than by the object&rsquo;s own setting and is shed first, so that a product&rsquo;s batch-to-batch dispersion may be a property of where its populations hand over, and not of how tightly each of them was made.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0035.html">
-          <span class="spec-no">Intercognix № 0035</span>
-          <span class="spec-title">The Class the Examples Draw</span>
-          <span class="spec-desc">What a court reading the words <em>or any other</em> at the end of a list in a statute, and a regulator granting a drug an indication in any tumour that carries a marker on the strength of the tumours it was tried in, may share — where a general term is granted on enumerated instances, its reach is not the width of its wording but the narrowest class that contains the instances; the reach is set by the span of the examples and not by their number, one example draws no class, examples sharing nothing but the term leave it whole, an express exclusion is an admission of foreseen overreach, and the reach is learnt only from the case that was never listed, so that an agnostic label's reach into the tumours it never saw may be a property of how far apart the tried tumours were, and not of how many there were.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0034.html">
-          <span class="spec-no">Intercognix № 0034</span>
-          <span class="spec-title">The Delay That Looks Like Death</span>
-          <span class="spec-desc">What a computer that cannot tell whether a silent partner has crashed or is merely slow, and a portfolio committee that cannot tell whether a silent drug programme is dead or merely late, may share — where failure is seen only as silence, no rule reads the difference and every rule is a wait with a verdict at its end; its two errors, the dead kept and the living killed, trade along one curve set by where the wait sits against a delay the rule cannot see, only a tighter bound on that delay moves the curve, and the system survives by never acting irreversibly on suspicion, so that a sponsor's zombies and its drugs that succeeded elsewhere may be two readings of one dial, moved by the latency of the evidence and not by the committee.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0033.html">
-          <span class="spec-no">Intercognix № 0033</span>
-          <span class="spec-title">The Lead That Closes From Behind</span>
-          <span class="spec-desc">What the gains of a preschool programme that vanish from the test scores because the other children catch up, and the durability of a drug's effect in a condition the body would have mended on its own, may share — where an intervention advances a system to a state the untreated reach anyway, the measured effect is the difference between two trajectories and is bounded by the comparator's arrival rather than by anything the intervention did; the ceiling on how long it can be measured is a property of the condition, computable before the drug exists and shared by every drug tested in it, a fade at that ceiling is no evidence of loss, and what survives is only what the lead bought while it lasted, so that the durability of a drug in a self-mending condition may belong to the indication and not to the drug.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0032.html">
-          <span class="spec-no">Intercognix № 0032</span>
-          <span class="spec-title">The Ore the Bottleneck Decides</span>
-          <span class="spec-desc">What a mine in which the same rock is ore when the mill is full and waste when the pit is, and the cutpoint on a biomarker that decides which patients a trial admits, may share — where a graded stream passes through stages of fixed capacity, the line that sorts it belongs to the stage that binds and not to the material; each stage has its own limiting line, the one in force sits where two stages fill together, and it falls as the remaining life shortens, so that a cutpoint may be set by screening throughput, trial capacity and exclusivity remaining, with the marker fixing only how many patients there are at each level.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0031.html">
-          <span class="spec-no">Intercognix № 0031</span>
-          <span class="spec-title">The Harm That Changed Hands</span>
-          <span class="spec-desc">What a court that declines to hear a proven injury because the remedy asked for would not undo it and a drug target that human genetics has shown to cause a disease may share — a claim to undo a harm by acting on its cause needs two causal links established separately, one running back from the injury to the conduct and one forward from the remedy to the injury as it now stands; the forward link is not implied by the backward one, is assessed against the relief actually requested, and fails wherever the injury is by now held by parties the remedy does not bind, so that genetic support is a finding of the first link only and a target's redressability is a quantity still to be scored.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0030.html">
-          <span class="spec-no">Intercognix № 0030</span>
-          <span class="spec-title">The Word That Forgets the Start</span>
-          <span class="spec-desc">What a fixed sequence of moves that brings a machine to a known state without anyone ever knowing where it began and the washout before the second period of a crossover trial may share — an unobserved state can be discarded rather than measured, by an input that carries every state the system might be in onto one; whether such an input exists is a matter of structure rather than of any rate, the state it reaches need not be the empty one, so waiting is merely one candidate input and is synchronising only by accident, and where some distinction survives every available input nothing resets the system at all.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0029.html">
-          <span class="spec-no">Intercognix № 0029</span>
-          <span class="spec-title">The Sound That Never Changed a Word</span>
-          <span class="spec-desc">What two speech sounds that differ audibly yet never distinguish a word and two disease subtypes that differ molecularly yet have never been told apart by a treatment may share — a distinction is real by virtue of the environments in which exchanging its members changes a result, not by the size of the difference, so a subtype is an indication only where some treatment has been able to tell, a split never tested across its members is a default rather than a finding, and the count of treatments that have told a split apart may predict whether the next edition of the classification keeps it.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0028.html">
-          <span class="spec-no">Intercognix № 0028</span>
-          <span class="spec-title">The Ring That Nothing Stressed</span>
-          <span class="spec-desc">What a tree grown on so kind a site that its rings are too even to place in the calendar and a drug target so constrained that a population carries no variation to associate with disease may share — a record read by matching against a shared forcing is silent about anything the forcing never moved, so a gene's legibility to population genetics tracks how much it was allowed to vary, not how much it matters, and the target a disease most depends on can be the one an association can least be used to find.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0027.html">
-          <span class="spec-no">Intercognix № 0027</span>
-          <span class="spec-title">The Match That Depends on the Light</span>
-          <span class="spec-desc">What two fabrics that match exactly under a shop’s lamps and part company in daylight and two compounds declared equivalent on an assay panel may share — an exact match made through a measurement of lower dimension is silent about everything it integrated away, and the silence grows with how unlike the things matched are, so the backup chosen to be most distinct from the lead is the one the panel can least compare it with.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0026.html">
-          <span class="spec-no">Intercognix № 0026</span>
-          <span class="spec-title">The Clause the Pencil Can Reach</span>
-          <span class="spec-desc">What a restrictive covenant that survives only if its bad words can be struck out without rewriting the rest and a chemical series carrying a liability may share — where the only repair is deletion, survival is decided by the seam between the parts rather than the size of the fault, so a series should be graded on whether its liability can be reached on its own.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0025.html">
-          <span class="spec-no">Intercognix № 0025</span>
-          <span class="spec-title">The Pass Nothing Could Have Failed</span>
-          <span class="spec-desc">What a hardware property that passes because its triggering condition never occurs and a safety study that finds no effect without ever reaching the pathway that would cause one may share — a clean result is worth only the conditions it actually met, so each negative in a safety package can be read as witnessed or vacuous before anyone is dosed.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0024.html">
-          <span class="spec-no">Intercognix № 0024</span>
-          <span class="spec-title">The Quota Nobody Reached</span>
-          <span class="spec-desc">What a trawler that stops fishing in March with most of its year’s allowance still in the sea and a chemical series stopped by the first property to fail may share — a limit that never binds is never tested, so a tally of what stopped the work ranks the limits by their place in a queue rather than by their severity.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0023.html">
-          <span class="spec-no">Intercognix № 0023</span>
-          <span class="spec-title">The Part Nobody Was Watching</span>
-          <span class="spec-desc">What a painter’s earlobe, attributed by a nineteenth-century physician, and a screening substitution that changed nothing may share — everything that qualifies converges on the parts under pressure, so identity survives in the parts nobody was attending to, and a hit’s binding mode may be read from the directions its neighbours were indifferent in.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0022.html">
-          <span class="spec-no">Intercognix № 0022</span>
-          <span class="spec-title">The Border That Moves With the Question</span>
-          <span class="spec-desc">What the boundary between liquid and gas above the critical point and a disease defined by a threshold on a continuous measure may share — where nothing changes abruptly, each observable draws the border in a different place, and the distance between their borders measures whether there is a class there at all.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0021.html">
-          <span class="spec-no">Intercognix № 0021</span>
-          <span class="spec-title">The Silence That Has A Size</span>
-          <span class="spec-desc">What a cipher built so that no small group of its parts reveals anything and a gene knockout that moves nothing may share — silence under low-order probing is an order rather than a small effect, no amount of depth recovers it, and the width of the silence is a ceiling on the complexity behind it.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0020.html">
-          <span class="spec-no">Intercognix № 0020</span>
-          <span class="spec-title">The Candidate Nobody Hired</span>
-          <span class="spec-desc">What a hiring test graded only on the people it let in and the enrichment of genetic support among approved drug targets may share — a predictor used to decide who is admitted can only be graded inside the band it drew, so the harder it is trusted the weaker it appears, and the number tracks its own adoption rather than its truth.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0019.html">
-          <span class="spec-no">Intercognix № 0019</span>
-          <span class="spec-title">The Value Not Yet Asked For</span>
-          <span class="spec-desc">What an archivist’s decision about which records to destroy and the fixed tissue list of a safety study may share — a rule that must choose before the question exists can be graded only by what it spared, because what was not kept cannot report what it would have answered.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0018.html">
-          <span class="spec-no">Intercognix № 0018</span>
-          <span class="spec-title">The Clause No Emergency Reaches</span>
-          <span class="spec-desc">What the short list of rights no emergency may suspend and a lead optimisation scorecard may share — the constraints that must be exempt from trade-off are fixed by whether their breach forecloses the return to normal, and no weight can express that, because a weight is a price.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0017.html">
-          <span class="spec-no">Intercognix № 0017</span>
-          <span class="spec-title">The Slope the Threshold Hides</span>
-          <span class="spec-desc">What the way seismologists read an earthquake catalogue and the hit rate of a drug screen may share — a count above a threshold hides a slope that belongs to the target and a floor that belongs to the assay, and a ligandability index built from the count inherits the assay’s floor as if it were a property of the protein.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0016.html">
-          <span class="spec-no">Intercognix № 0016</span>
-          <span class="spec-title">The Deadline That Carries the Claim</span>
-          <span class="spec-desc">What a theorem about running programs and the deadline on a clinical endpoint may share — a finite watch can refute one kind of claim and only confirm the other, and where the promise is of the second kind the deadline carries whatever the endpoint no longer states.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0015.html">
-          <span class="spec-no">Intercognix № 0015</span>
-          <span class="spec-title">The Copy That Counts for Nothing</span>
-          <span class="spec-desc">What a philologist’s elimination of copied manuscripts and the evidence behind a drug target may share — a witness copied from a witness you still hold counts for nothing, so a corpus is worth its surviving independent sources and nothing about its size.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0014.html">
-          <span class="spec-no">Intercognix № 0014</span>
-          <span class="spec-title">The Store That Returns the Newest First</span>
-          <span class="spec-desc">What a silo’s discharge order and a drug’s tissue washout may share — a store that is filled repeatedly has an order of release that no measurement of its level reports, and only a marked consignment reads it.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0013.html">
-          <span class="spec-no">Intercognix № 0013</span>
-          <span class="spec-title">The Rate That Falls the Longer You Look</span>
-          <span class="spec-desc">What a sedimentation rate and a drug’s terminal half-life may share — a rate that keeps falling as the window widens is not a bad measurement but a measurement of something else, and its exponent is the datum.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0012.html">
-          <span class="spec-no">Intercognix № 0012</span>
-          <span class="spec-title">The Consignment That Splits Itself</span>
-          <span class="spec-desc">What a customs rule of origin and the ten per cent metabolite threshold may share — a fractional line assessed piece by piece is a rule about division, and the cheapest way to satisfy it is to split the fraction rather than reduce it.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0011.html">
-          <span class="spec-no">Intercognix № 0011</span>
-          <span class="spec-title">The Comma You Must Place Somewhere</span>
-          <span class="spec-desc">What a keyboard tuned in 1691 and a drug lead that will not come clean may share — when the demands exceed the degrees of freedom, the error is conserved and only its place is yours to choose.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0010.html">
-          <span class="spec-no">Intercognix № 0010</span>
-          <span class="spec-title">The Parcel Described by Its Neighbours</span>
-          <span class="spec-desc">What a land ordinance of 1785 and a disease defined by what it is not may share — a boundary drawn to the neighbours' fences moves on the neighbours' schedule.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0009.html">
-          <span class="spec-no">Intercognix № 0009</span>
-          <span class="spec-title">The Column You May Remove</span>
-          <span class="spec-desc">What a building code written after a 1968 collapse and drug target validation may share — criticality is not what an element carries, it is what the system does without it.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0008.html">
-          <span class="spec-no">Intercognix № 0008</span>
-          <span class="spec-title">The Feast That Chooses the Survivors</span>
-          <span class="spec-desc">What a whale carcass on the abyssal floor and a tumour under treatment may share — a sudden surplus of energy forces the same staged succession.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0007.html">
-          <span class="spec-no">Intercognix № 0007</span>
-          <span class="spec-title">The Drug That Refuses to Stay</span>
-          <span class="spec-desc">What bufferless network routing and protein degraders may share — when the next step is irreversible, holding on is the cost, not the service.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0006.html">
-          <span class="spec-no">Intercognix № 0006</span>
-          <span class="spec-title">The Vowel in the Protein</span>
-          <span class="spec-desc">What the acoustics of vowels and dynamic allostery may share — shape a cavity and the output changes without touching the source.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0005.html">
-          <span class="spec-no">Intercognix № 0005</span>
-          <span class="spec-title">The Trespass That Becomes a Road</span>
-          <span class="spec-desc">What prescriptive easements and slime mould networks may share — paths worn by use long enough stop being trespasses and become infrastructure.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0004.html">
-          <span class="spec-no">Intercognix № 0004</span>
-          <span class="spec-title">The Negative Space</span>
-          <span class="spec-desc">What negative theology and high-dimensional embeddings may share — in a space large enough, a thing can only be defined by what it is not.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0003.html">
-          <span class="spec-no">Intercognix № 0003</span>
-          <span class="spec-title">The Tidy Death</span>
-          <span class="spec-desc">What program slicing and programmed cell death may share — how a system deletes part of itself without poisoning the rest.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0002.html">
-          <span class="spec-no">Intercognix № 0002</span>
-          <span class="spec-title">The Restless Triangle</span>
-          <span class="spec-desc">What weak social ties and frustrated magnets may share — networks that cannot settle locally are the ones news can cross.</span>
-          <span class="spec-status">candidate · unvalidated</span>
-        </a>
-        <a class="specimen-entry" href="intercognix-0001.html">
-          <span class="spec-no">Intercognix № 0001</span>
-          <span class="spec-title">The Unwritten Shock Absorbers</span>
-          <span class="spec-desc">What a 1940s biology idea and constitutional law may share — durable systems and their unwritten buffers.</span>
-          <span class="spec-status">candidate · unvalidated</span>
         </a>
       </div>
 
@@ -1120,7 +893,7 @@
   <div class="colophon">
     <p><span class="coined">Intercognix was coined by Jay Gontu, 2026.</span> This folio is its record.</p>
     <p>© 2026 Intercognix · Every specimen remains a candidate until validated.</p>
-    <p class="links"><a href="https://app.intercognix.com/">Run an expedition</a> &nbsp;·&nbsp; <a href="specimens.html">The Intercognix Catalogue</a> &nbsp;·&nbsp; <a href="#conversation">Hear the conversation</a> &nbsp;·&nbsp; <a href="#" rel="me">Read the original essay</a> &nbsp;·&nbsp; <a href="#" rel="me">Write to the author on LinkedIn</a></p>
+    <p class="links"><a href="https://app.intercognix.com/">Run an expedition</a><span class="sep">·</span><a href="specimens.html">The Intercognix Catalogue</a><span class="sep">·</span><a href="#conversation">Hear the conversation</a></p>
   </div>
 </footer>
 
@@ -1165,15 +938,35 @@
 </script>
 <script>
   // Chapter jumps for the conversation: seek, then play from the chosen mark.
+  // The active chapter follows playback so the folio keeps its place.
   (function(){
     var video = document.getElementById('overviewVideo');
     var nav = document.querySelector('.chapters');
+    var plate = document.getElementById('conversation');
     if (!video || !nav) return;
+    var buttons = Array.prototype.slice.call(nav.querySelectorAll('button[data-t]'));
+    var marks = buttons.map(function(btn){ return Number(btn.getAttribute('data-t')); });
+    function setActive(index){
+      buttons.forEach(function(btn, i){
+        if (i === index) btn.setAttribute('aria-current', 'true');
+        else btn.removeAttribute('aria-current');
+      });
+    }
+    function activeIndex(t){
+      var idx = -1;
+      for (var i = 0; i < marks.length; i++){
+        if (t + 0.05 >= marks[i]) idx = i;
+      }
+      return idx;
+    }
+    function sync(){ setActive(activeIndex(video.currentTime || 0)); }
     nav.addEventListener('click', function(e){
       var btn = e.target.closest('button[data-t]');
       if (!btn) return;
       var t = Number(btn.getAttribute('data-t'));
       if (!isFinite(t)) return;
+      setActive(buttons.indexOf(btn));
+      if (plate) plate.classList.add('is-seeking');
       var start = function(){
         try { video.currentTime = t; } catch (err) {}
         var play = video.play();
@@ -1183,6 +976,41 @@
       else video.addEventListener('loadedmetadata', start, { once: true });
       video.focus();
     });
+    video.addEventListener('timeupdate', sync);
+    video.addEventListener('seeked', function(){
+      if (plate) plate.classList.remove('is-seeking');
+      sync();
+    });
+    video.addEventListener('play', function(){
+      if (plate) plate.classList.remove('is-seeking');
+    });
+  })();
+
+  // Running-head orientation: mark the section now in view.
+  (function(){
+    var links = Array.prototype.slice.call(document.querySelectorAll('.running-head nav a[href^="#"]'));
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var map = {};
+    links.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      var el = document.getElementById(id);
+      if (el) map[id] = a;
+    });
+    var visible = {};
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        visible[entry.target.id] = entry.isIntersecting ? entry.intersectionRatio : 0;
+      });
+      var best = null, score = 0;
+      Object.keys(map).forEach(function(id){
+        if ((visible[id] || 0) > score){ score = visible[id]; best = id; }
+      });
+      links.forEach(function(a){
+        if (best && a === map[best]) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+    }, { rootMargin: '-20% 0px -55% 0px', threshold: [0, 0.15, 0.4, 0.7] });
+    Object.keys(map).forEach(function(id){ observer.observe(document.getElementById(id)); });
   })();
 </script>
 <script>
