@@ -247,12 +247,9 @@
   @media(max-width:780px){
     figure.plate-video .plate-lead{font-size:1rem}
     .chapters{
-      display:flex;flex-wrap:wrap;justify-content:center;
-      gap:.1rem .85rem;
       font-size:.88rem;line-height:1.35;
     }
     .chapters .ch-label{width:100%}
-    .chapters .sep{display:none}
     .chapters button{
       font-size:.88rem;
       padding:.4rem .05rem;
@@ -278,7 +275,7 @@
     font-style:italic;color:var(--ink-faded);
   }
   .chapters .ch-label{
-    display:block;margin-bottom:.25rem;
+    display:block;width:100%;margin-bottom:.15rem;
     font-variant:small-caps;letter-spacing:.08em;font-style:normal;
     font-size:.82rem;color:var(--red-ink);
   }
@@ -291,7 +288,8 @@
   .chapters button:hover span{border-color:var(--red-ink)}
   .chapters button[aria-current="true"]{color:var(--ink);font-style:normal}
   .chapters button[aria-current="true"] span{border-color:var(--ink)}
-  .chapters .sep{margin:0 .4rem;color:var(--ink-faded);font-style:normal}
+  .chapters .sep{display:none}
+  .chapters{display:flex;flex-wrap:wrap;justify-content:center;gap:.15rem .95rem}
 
   /* ---------- figure diagram ---------- */
   .figure-block{
@@ -592,10 +590,13 @@
     border-bottom:1px solid rgba(140,59,36,.4);padding:0;
   }
   .circulate a:hover,.circulate button:hover{border-color:var(--red-ink)}
-  .circulate .sep{margin:0 .4rem;color:var(--ink-faded)}
+  .circulate .sep,.colophon .links .sep{display:none}
+  .circulate{column-gap:.95rem}
+  .colophon .links{gap:.35rem .95rem}
   .circulate .share-bit,.colophon .links .share-bit{
     display:inline-flex;align-items:baseline;white-space:nowrap;
-  }</style>
+  }
+</style>
 </head>
 <body>
 <a class="skip" href="#top">Skip to the folio</a>
@@ -617,7 +618,7 @@
   <!-- TITLE PAGE -->
   <div class="titlepage">
     <img class="device" src="intercognix-mark-2x.png" width="345" height="192" alt="">
-    <p class="catalogue-no">Entered into the catalogue of human knowledge, anno 2026 · Folio the First</p>
+    <p class="catalogue-no">Folio the First · anno 2026</p>
     <h1>The Unknown Between the&nbsp;Known</h1>
     <p class="subtitle">Being an account of a territory that appears on no map — the space between things humanity has already written down — and of the word coined to name what is found there.</p>
     <p class="dek">Hypothesis generation and cross-domain insight discovery for researchers, university partners, and R&amp;D teams.</p>
