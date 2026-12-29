@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Intercognix — The Unknown Between the Known</title>
-<meta name="description" content="Intercognix finds candidate insights in the relationships among things already known. Hypothesis generation and cross-domain discovery for researchers, university partners, and R&amp;D teams.">
+<title>Intercognix — The Discovery Engine</title>
+<meta name="description" content="Intercognix is the Discovery Engine: it searches deliberately distant fields for a mechanism that fits a stuck problem, then has an independent reviewer try to break it. Research beta for researchers, university partners, and R&amp;D teams.">
 <link rel="canonical" href="https://intercognix.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Intercognix">
-<meta property="og:title" content="Intercognix — The Unknown Between the Known">
-<meta property="og:description" content="Hypothesis generation and cross-domain insight discovery for researchers, university partners, and R&amp;D teams.">
+<meta property="og:title" content="Intercognix — The Discovery Engine">
+<meta property="og:description" content="Don't wait for serendipity. Invite it. Cross-domain discovery for researchers, university partners, and R&amp;D teams.">
 <meta property="og:url" content="https://intercognix.com/">
-<meta property="og:image" content="https://intercognix.com/intercognix-hero.jpg">
-<meta property="og:image:alt" content="A dark library corridor at night; a golden thread of light arcs between two glowing books.">
+<meta property="og:image" content="https://intercognix.com/intercognix-overview-poster.jpg?v=3">
+<meta property="og:image:alt" content="Title card for the conversation The Untapped Potential of Human Knowledge.">
 <meta property="og:image:width" content="1920">
-<meta property="og:image:height" content="1072">
+<meta property="og:image:height" content="1080">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Intercognix — The Unknown Between the Known">
-<meta name="twitter:description" content="Hypothesis generation and cross-domain insight discovery for researchers, university partners, and R&amp;D teams.">
-<meta name="twitter:image" content="https://intercognix.com/intercognix-hero.jpg">
+<meta name="twitter:title" content="Intercognix — The Discovery Engine">
+<meta name="twitter:description" content="Don't wait for serendipity. Invite it. Cross-domain discovery for researchers, university partners, and R&amp;D teams.">
+<meta name="twitter:image" content="https://intercognix.com/intercognix-overview-poster.jpg?v=3">
 <meta name="theme-color" content="#efe6d0">
 <script type="application/ld+json">
 {
@@ -26,14 +26,14 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "name": "Intercognix",
+      "name": "Intercognix — The Discovery Engine",
       "url": "https://intercognix.com/",
-      "description": "The unknown between the known — a folio on candidate insights discoverable through relationships among independently known things."
+      "description": "The Discovery Engine searches deliberately distant fields for a mechanism that fits an unsolved problem, then has an independent reviewer try to break it."
     },
     {
       "@type": "DefinedTerm",
       "name": "Intercognix",
-      "description": "A candidate insight discoverable through previously unrecognized relationships among independently known information, concepts, observations, or domains.",
+      "description": "A candidate insight discoverable through previously unrecognized relationships among independently known things.",
       "url": "https://intercognix.com/",
       "termCode": "intercognix"
     },
@@ -41,7 +41,9 @@
       "@type": "Organization",
       "name": "Intercognix",
       "url": "https://intercognix.com/",
-      "logo": "https://intercognix.com/intercognix-mark-2x.png"
+      "logo": "https://intercognix.com/intercognix-mark-2x.png",
+      "email": "connect@intercognix.com",
+      "founder": { "@type": "Person", "name": "Jay Gontu" }
     },
     {
       "@type": "VideoObject",
@@ -64,6 +66,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="folio.css">
 <style>
   :root{
     --paper:#efe6d0;
@@ -88,6 +91,7 @@
     font-family:'EB Garamond',Georgia,serif;
     font-size:1.15rem;
     line-height:1.72;
+    overflow-x:hidden;
   }
   ::selection{background:var(--gold);color:var(--paper)}
   a{color:var(--red-ink);text-decoration:none;border-bottom:1px solid rgba(140,59,36,.4)}
@@ -102,94 +106,43 @@
   }
   .skip:focus{transform:none}
 
-  /* ---------- running head ---------- */
-  .running-head{
-    display:flex;justify-content:space-between;align-items:baseline;
-    max-width:64rem;margin:0 auto;
-    padding:1.15rem clamp(1.25rem,4vw,2.5rem) .85rem;
-    border-bottom:1px solid var(--rule);
-    font-size:.95rem;color:var(--ink-faded);
-  }
-  .running-head .mark{font-family:'IM Fell English',serif;font-size:1.1rem;color:var(--ink);border:none}
-  .running-head .mark{white-space:nowrap;flex-shrink:0}
-  .running-head nav a{white-space:nowrap}
-  .running-head .mark img{height:1.6rem;width:auto;vertical-align:middle;margin:-.15rem .55rem 0 0}
-  @media(max-width:640px){.running-head .mark img{height:1.3rem;margin-right:.4rem}}
-  .running-head nav a{border:none;color:var(--ink-faded);margin-left:1.25rem;font-style:italic}
-  .running-head nav a:hover,.running-head nav a[aria-current="true"]{color:var(--red-ink)}
-  .running-head nav a[aria-current="true"]{border-bottom:1px solid rgba(140,59,36,.45)}
-  @media(max-width:780px){
-    .running-head{flex-wrap:wrap;align-items:flex-start;row-gap:.55rem;padding-top:.95rem}
-    .running-head nav{
-      margin-left:0;width:100%;
-      display:flex;flex-wrap:wrap;justify-content:flex-start;
-      gap:.15rem .95rem;
-    }
-    .running-head nav a{margin-left:0}
-  }
-
-  /* ---------- title page ---------- */
   .titlepage{
     max-width:64rem;margin:0 auto;
-    padding:clamp(1.05rem,2.6vh,1.8rem) clamp(1.25rem,4vw,2.5rem) .85rem;
+    padding:clamp(1.1rem,2.8vh,1.8rem) clamp(1.25rem,4vw,2.5rem) 1rem;
   }
-  .titlepage .device{
-    display:block;height:clamp(2.1rem,4.4vw,2.8rem);width:auto;
-    margin:0 0 .65rem -.15rem;
-  }
-  @media(max-width:780px){
-    .titlepage .device{display:none}
-    .titlepage{padding-top:.95rem}
-  }
-  .titlepage .catalogue-no{
-    font-size:.9rem;color:var(--ink-faded);font-style:italic;
+  .titlepage .kicker{
+    font-style:italic;color:var(--ink-faded);font-size:1rem;
   }
   .titlepage h1{
     font-family:'IM Fell English',serif;
     font-weight:400;
-    font-size:clamp(2.05rem,5.2vw,3.85rem);
-    line-height:1.06;
+    font-size:clamp(2.15rem,5.4vw,3.7rem);
+    line-height:1.05;
     max-width:14ch;
-    margin-top:.45rem;
-  }
-  .titlepage .subtitle{
-    margin-top:.75rem;max-width:46ch;
-    font-size:clamp(1.02rem,1.6vw,1.18rem);
-    font-style:italic;color:var(--ink-faded);
+    margin-top:.35rem;
   }
   .titlepage .dek{
-    margin-top:.65rem;max-width:48ch;
-    font-size:1.02rem;color:var(--ink);
+    margin-top:.75rem;max-width:46ch;
+    font-size:1.08rem;
+  }
+  .titlepage .audience{
+    margin-top:.45rem;max-width:46ch;
+    color:var(--ink-faded);font-style:italic;
   }
   .opening-actions{
-    margin-top:.8rem;
-    font-style:italic;font-size:1.02rem;
+    margin-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.7rem 1.2rem;align-items:center;
   }
-  .opening-actions .sep{margin:0 .45rem;color:var(--ink-faded);font-style:normal}
   .imprint{
-    margin-top:.8rem;padding-top:.55rem;
+    margin-top:.9rem;padding-top:.55rem;
     border-top:3px double var(--rule);
     display:inline-block;
     font-size:.88rem;color:var(--ink-faded);
   }
-  @media(max-width:780px){
-    .imprint{display:none}
-    .titlepage .subtitle{margin-top:.55rem}
-    .running-head{padding-top:.75rem;padding-bottom:.6rem}
-  }
-  @media(max-width:400px){
-    .running-head{padding-top:.55rem;padding-bottom:.5rem}
-    .titlepage{padding-top:.7rem;padding-bottom:.55rem}
-    .titlepage h1{font-size:1.82rem}
-    .titlepage .subtitle{font-size:.98rem;line-height:1.45;margin-top:.4rem}
-    .titlepage .dek{font-size:.98rem;margin-top:.45rem}
-    .opening-actions{margin-top:.55rem}
-  }
 
-  /* ---------- folio sections: margin + main ---------- */
   section{
     max-width:64rem;margin:0 auto;
-    padding:3.2rem clamp(1.25rem,4vw,2.5rem);
+    padding:2.8rem clamp(1.25rem,4vw,2.5rem);
     border-top:1px solid var(--rule-soft);
   }
   .folio{
@@ -197,21 +150,20 @@
     grid-template-columns:11rem minmax(0,38rem);
     column-gap:2.5rem;row-gap:.4rem;
   }
-  .folio h2{
-    grid-column:1/-1;
+  .folio h2, section > h2{
     font-family:'IM Fell English',serif;font-weight:400;
     font-size:clamp(1.6rem,3vw,2.1rem);
-    margin-bottom:1.6rem;
+    margin-bottom:1.2rem;
   }
-  .folio h2 .numeral{color:var(--red-ink);margin-right:.6rem}
+  .folio h2{grid-column:1/-1}
+  .folio h2 .numeral, section > h2 .numeral{color:var(--red-ink);margin-right:.6rem}
   .margin-note{
     grid-column:1;
     font-size:.92rem;line-height:1.5;
     font-style:italic;color:var(--red-ink);
-    padding-top:.35rem;
-    text-align:right;
+    padding-top:.35rem;text-align:right;
   }
-  .folio p.main{grid-column:2;margin-bottom:1.35rem}
+  .folio p.main{grid-column:2;margin-bottom:1.2rem}
   .folio p.main:last-child{margin-bottom:0}
   sup.fn{color:var(--red-ink);font-size:.75em}
   @media(max-width:780px){
@@ -221,13 +173,12 @@
       border-left:2px solid var(--red-ink);
       padding:.1rem 0 .1rem .8rem;margin:.2rem 0 .8rem;
     }
-    .folio p.main{grid-column:1}
+    .folio p.main,.catalog-card{grid-column:1}
   }
 
-  /* ---------- plate ---------- */
   figure.plate{
     max-width:52rem;margin:0 auto;
-    padding:0 clamp(1.25rem,4vw,2.5rem) 3.2rem;
+    padding:0 clamp(1.25rem,4vw,2.5rem) 2.6rem;
     text-align:center;
   }
   figure.plate .frame{
@@ -241,24 +192,9 @@
   figure.plate figcaption{
     margin-top:1rem;font-size:.95rem;color:var(--ink-faded);font-style:italic;
   }
-  figure.plate-corridor{padding-top:.4rem}
-
-  /* ---------- plate I: the conversation ---------- */
   figure.plate-video{
-    padding-top:.15rem;padding-bottom:2.4rem;
+    padding-top:.2rem;padding-bottom:2.2rem;
     scroll-margin-top:1.2rem;
-  }
-  @media(max-width:780px){
-    figure.plate-video .plate-lead{font-size:1rem}
-    .chapters{
-      font-size:.88rem;line-height:1.35;
-    }
-    .chapters .ch-label{width:100%}
-    .chapters button{
-      font-size:.88rem;
-      padding:.4rem .05rem;
-      min-height:2.5rem;
-    }
   }
   figure.plate-video .plate-lead{
     max-width:40rem;margin:.85rem auto 0;
@@ -268,372 +204,145 @@
   figure.plate-video .frame{background:#12151c}
   figure.plate-video video{
     width:100%;height:auto;display:block;
-    aspect-ratio:16/9;
-    background:#12151c;
+    aspect-ratio:16/9;background:#12151c;
   }
   figure.plate-video.is-seeking .frame{outline-color:var(--red-ink)}
   figure.plate-video figcaption cite{font-style:italic}
   .chapters{
     margin:1.05rem auto 0;max-width:42rem;
-    font-size:.92rem;line-height:1.7;
+    display:flex;flex-wrap:wrap;justify-content:center;gap:.1rem .85rem;
+    font-size:.95rem;line-height:1.4;
     font-style:italic;color:var(--ink-faded);
   }
   .chapters .ch-label{
-    display:block;width:100%;margin-bottom:.15rem;
+    display:block;width:100%;margin-bottom:.1rem;
     font-variant:small-caps;letter-spacing:.08em;font-style:normal;
     font-size:.82rem;color:var(--red-ink);
   }
   .chapters button{
-    font-family:'EB Garamond',Georgia,serif;font-size:.92rem;font-style:italic;
+    font-family:'EB Garamond',Georgia,serif;font-size:.95rem;font-style:italic;
     color:var(--red-ink);background:none;border:none;cursor:pointer;
-    padding:0;
+    min-height:40px;padding:.45rem .1rem;
   }
   .chapters button span{border-bottom:1px solid rgba(140,59,36,.4)}
   .chapters button:hover span{border-color:var(--red-ink)}
   .chapters button[aria-current="true"]{color:var(--ink);font-style:normal}
   .chapters button[aria-current="true"] span{border-color:var(--ink)}
   .chapters .sep{display:none}
-  .chapters{display:flex;flex-wrap:wrap;justify-content:center;gap:.15rem .95rem}
 
-  /* ---------- figure diagram ---------- */
-  .figure-block{
-    grid-column:2;
-    margin:.6rem 0 1.4rem;
-    border:1px solid var(--rule);
-    padding:1.6rem 1.2rem 1rem;
-    text-align:center;
-    background:rgba(255,250,235,.4);
+  .steps-home,.cards,.offer,.about-strip{
+    max-width:64rem;margin:0 auto;
+    padding:2.6rem clamp(1.25rem,4vw,2.5rem);
+    border-top:1px solid var(--rule-soft);
   }
-  @media(max-width:780px){.figure-block{grid-column:1}}
-  .figure-block button{background:none;border:none;cursor:pointer;width:100%;display:block}
-  .figure-block svg{width:100%;max-width:460px;height:auto;overflow:visible}
-  .fig-node{fill:none;stroke:var(--ink);stroke-width:1.3}
-  .fig-label{font-family:'IM Fell English',serif;font-size:26px;fill:var(--ink)}
-  .fig-bridge{fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round}
-  .fig-x{opacity:0;transition:opacity .5s ease}
-  .revealed .fig-x{opacity:1}
-  .fig-x text{font-family:'IM Fell English',serif;font-size:34px;fill:var(--red-ink)}
-  .fig-x circle{fill:none;stroke:var(--red-ink);stroke-width:.8;stroke-dasharray:3 3}
-  .figure-block figcaption{
-    margin-top:.8rem;font-size:.92rem;font-style:italic;color:var(--ink-faded);
-  }
-
-  /* ---------- catalog card ---------- */
-  .card-wrap{padding-top:3.2rem}
-  .card-head-title{
+  .steps-home h2,.cards h2,.offer h2,.about-strip h2{
     font-family:'IM Fell English',serif;font-weight:400;
-    font-size:clamp(1.6rem,3vw,2.1rem);
-    margin:0 0 1.6rem;
+    font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:.7rem;
   }
-  .card-head-title .numeral{color:var(--red-ink);margin-right:.6rem}
-  .catalog-card{
-    max-width:38rem;margin:0 auto;
-    background:#f6efdc;
-    border:1px solid var(--rule);
-    box-shadow:2px 3px 0 rgba(43,33,23,.12);
-    padding:1.6rem 1.8rem 2.2rem;
-    position:relative;
-    background-image:repeating-linear-gradient(
-      to bottom,
-      transparent 0, transparent 2.05rem,
-      var(--rule-soft) 2.05rem, var(--rule-soft) calc(2.05rem + 1px)
-    );
-    background-position:0 4.6rem;
+  .steps-home h2 .numeral,.cards h2 .numeral,.offer h2 .numeral,.about-strip h2 .numeral{
+    color:var(--red-ink);margin-right:.6rem;
   }
-  .catalog-card .head{
-    display:flex;justify-content:space-between;align-items:baseline;
-    border-bottom:2px solid var(--red-ink);
-    padding-bottom:.5rem;margin-bottom:1rem;
+  .phase-line{font-style:italic;color:var(--ink-faded);margin-bottom:1rem}
+  .step-grid,.card-grid{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;
   }
-  .catalog-card .head .term{
-    font-family:'IM Fell English',serif;font-size:clamp(1.7rem,4vw,2.4rem);
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media(max-width:860px){
+    .step-grid,.card-grid{grid-template-columns:1fr}
   }
-  .catalog-card .head .class-no{font-size:.85rem;color:var(--ink-faded);font-style:italic}
-  .catalog-card .etym{font-style:italic;color:var(--ink-faded);line-height:2.05rem}
-  .catalog-card .def{line-height:2.05rem;margin-top:0}
-  .catalog-card .def b{font-weight:600}
-  .catalog-card .punch{
-    position:absolute;left:50%;bottom:.55rem;transform:translateX(-50%);
-    width:14px;height:14px;border-radius:50%;
-    border:1px solid var(--rule);background:var(--paper);
-  }
-
-  /* ---------- is / is not ledger ---------- */
-  .ledger{
-    max-width:38rem;margin:2.2rem auto 0;
-    display:grid;grid-template-columns:1fr 1fr;
-    border:1px solid var(--rule);
-    font-size:1.02rem;
-  }
-  .ledger>div{padding:1.1rem 1.3rem}
-  .ledger>div:first-child{border-right:1px solid var(--rule)}
-  .ledger h3{
-    font-family:'IM Fell English',serif;font-weight:400;font-size:1.15rem;
-    margin-bottom:.6rem;
-  }
-  .ledger ul{list-style:none}
-  .ledger li{padding:.22rem 0;color:var(--ink-faded)}
-  .ledger .yes li::before{content:"✓ ";color:var(--gold)}
-  .ledger .no li::before{content:"✗ ";color:var(--red-ink)}
-  @media(max-width:600px){
-    .ledger{grid-template-columns:1fr}
-    .ledger>div:first-child{border-right:none;border-bottom:1px solid var(--rule)}
-  }
-  .caveat{max-width:38rem;margin:1.8rem auto 0;font-style:italic;color:var(--ink-faded)}
-
-  /* ---------- the practice / prompt slip ---------- */
-  .slip{
-    grid-column:2;
-    border:1px solid var(--rule);
-    border-left:4px solid var(--gold);
-    background:#f6efdc;
-    padding:1.4rem 1.5rem;
-    margin:.4rem 0 1.2rem;
-  }
-  @media(max-width:780px){.slip{grid-column:1}}
-  .slip p{font-style:italic;line-height:1.75}
-  .slip .copy-btn{
-    margin-top:1.1rem;
-    font-family:'EB Garamond',serif;font-size:1rem;
-    background:none;color:var(--red-ink);
-    border:1px solid var(--red-ink);
-    padding:.45rem 1.2rem;cursor:pointer;
-    transition:background .15s,color .15s;
-  }
-  .slip .copy-btn:hover{background:var(--red-ink);color:var(--paper)}
-
-  /* ---------- specimen catalogue teaser ---------- */
-  .specimen-list{grid-column:2}
-  @media(max-width:780px){.specimen-list{grid-column:1}}
-  .specimen-entry{
-    display:block;
+  .step-card,.hyp-card{
     border:1px solid var(--rule);
     background:#f6efdc;
     box-shadow:2px 3px 0 rgba(43,33,23,.12);
-    padding:1.1rem 1.4rem 1.2rem;
-    margin-bottom:1rem;
+    padding:1.05rem 1.15rem 1.15rem;
     color:var(--ink);
-    transition:box-shadow .15s, transform .15s;
   }
-  .specimen-entry:hover{
-    border-color:var(--red-ink);
-    box-shadow:3px 4px 0 rgba(140,59,36,.2);
-    transform:translate(-1px,-1px);
+  .hyp-card{display:block}
+  .hyp-card:hover{border-color:var(--red-ink)}
+  .step-card h3,.hyp-card h3{
+    font-family:'IM Fell English',serif;font-weight:400;font-size:1.25rem;
+    margin:.2rem 0 .4rem;
   }
-  .specimen-entry .spec-no{
-    font-family:'IM Fell English',serif;color:var(--red-ink);
-    margin-right:.7rem;
-  }
-  .specimen-entry .spec-title{font-family:'IM Fell English',serif;font-size:1.25rem}
-  .specimen-entry .spec-desc{
-    display:-webkit-box;margin-top:.35rem;color:var(--ink-faded);font-size:1rem;
-    -webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;
-  }
-  .specimen-entry .spec-status{
-    display:inline-block;margin-top:.6rem;
-    font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;
-    color:var(--red-ink);border:1px solid var(--red-ink);
-    padding:.15rem .6rem;opacity:.75;
-  }
-  .browse-all{
-    grid-column:2;margin-top:.4rem;
-    font-style:italic;font-size:1.05rem;
-  }
-  @media(max-width:780px){.browse-all{grid-column:1}}
+  .hyp-card .fields{font-style:italic;color:var(--red-ink);font-size:.95rem}
+  .hyp-card .test{margin-top:.55rem;color:var(--ink-faded);font-size:1rem}
+  .more{margin-top:1rem;font-style:italic}
 
-  /* ---------- the engine: a notice, set apart like a pasted-in broadside ---------- */
-  .engine-notice{
-    grid-column:2;margin-top:2rem;
+  .offer-box{
     border:1px solid var(--ink);outline:1px solid var(--rule);outline-offset:5px;
     background:rgba(255,252,243,.5);
-    padding:1.7rem 1.8rem 1.6rem;
+    padding:1.4rem 1.5rem 1.35rem;
+    max-width:42rem;
   }
-  @media(max-width:780px){.engine-notice{grid-column:1}}
-  .engine-notice .now{
-    font-variant:small-caps;letter-spacing:.14em;font-size:.82rem;
-    color:var(--red-ink);display:block;margin-bottom:.5rem;
+  .offer-box p{margin:0 0 .85rem}
+  .offer-box ul{margin:0 0 .9rem 1.1rem}
+  .offer-box li{margin-bottom:.4rem}
+  .catalog-card{
+    grid-column:2;
+    max-width:38rem;margin:1rem 0 0;
+    background:#f6efdc;border:1px solid var(--rule);
+    box-shadow:2px 3px 0 rgba(43,33,23,.12);
+    padding:1.2rem 1.4rem 1.3rem;
   }
-  .engine-notice h3{
-    font-family:'IM Fell English',serif;font-weight:400;
-    font-size:clamp(1.3rem,2.4vw,1.6rem);margin:0 0 .9rem;
-  }
-  .engine-notice p{margin:0 0 1rem;font-size:1.02rem}
-  .engine-notice p:last-child{margin-bottom:0}
-  /* a pressed-in plate rather than an underline: it survives wrapping on a narrow page */
-  .engine-open{
-    display:inline-block;border:1px solid var(--ink);
-    font-family:'IM Fell English',serif;font-size:1.2rem;line-height:1.3;
-    color:var(--ink);background:var(--gold-bright);
-    padding:.55rem 1.15rem;
-    box-shadow:3px 3px 0 rgba(43,33,23,.22);
-    transition:background .15s,color .15s,box-shadow .15s,transform .15s;
-  }
-  .engine-open:hover{background:var(--ink);color:var(--paper);box-shadow:4px 4px 0 rgba(43,33,23,.3)}
-  .engine-open:active{transform:translate(2px,2px);box-shadow:1px 1px 0 rgba(43,33,23,.3)}
-  .engine-open .arrow{color:inherit;margin-left:.5rem}
-  .engine-who{font-style:italic;color:var(--ink-faded);font-size:.95rem}
-  .engine-asks-lede{font-style:italic;color:var(--ink-faded);font-size:.95rem;margin-bottom:.55rem!important}
-  .engine-asks{
-    margin:0 0 1rem;padding:0;list-style:none;
-    font-size:.95rem;color:var(--ink-faded);
-  }
-  .engine-asks li{
-    padding-left:1.1rem;margin-bottom:.55rem;position:relative;line-height:1.55;
-  }
-  .engine-asks li:last-child{margin-bottom:0}
-  .engine-asks li::before{
-    content:"—";position:absolute;left:0;color:var(--red-ink);
-  }
-  .engine-asks b{color:var(--ink);font-weight:600}
-  /* the short lines are a cadence, not paragraphs: they want to sit close together */
-  .engine-notice p.beat{margin-bottom:.3rem}
-  .engine-notice p.beat + p{margin-top:1rem}
-  .engine-notice h4{
-    font-family:'IM Fell English',serif;font-weight:400;
-    font-size:clamp(1.12rem,2vw,1.3rem);
-    margin:1.6rem 0 .9rem;color:var(--ink);
-  }
-  .engine-ladder{margin-top:1.3rem!important;line-height:1.8}
-  .engine-ladder b{font-weight:600}
-  .engine-cta{margin-top:1.5rem!important}
-  .engine-url{
-    display:block;margin-top:.45rem;
-    font-style:italic;color:var(--ink-faded);font-size:.95rem;
-  }
-  .engine-free{font-style:italic;color:var(--ink-faded);font-size:.95rem}
-  .engine-rule{
-    border:0;border-top:1px solid var(--rule-soft);
-    margin:1.6rem 0 1.4rem;
-  }
-  .engine-yours{font-size:.98rem}
-  .engine-yours b{font-weight:600}
+  .catalog-card .term{font-family:'IM Fell English',serif;font-size:1.7rem}
+  .catalog-card .etym{font-style:italic;color:var(--ink-faded);margin:.3rem 0}
+  .about-strip p{max-width:46rem;margin-bottom:.8rem}
 
-  /* ---------- specimen rail (wide screens) ---------- */
-  .spec-rail{display:none}
-  @media(min-width:1360px){
-    /* Composition: column 64rem + 2rem gap + 18rem rail = one 84rem group,
-       centered in the viewport. padding-right:20rem re-centers the folio
-       blocks so the GROUP (not just the column) is what's centered. */
-    body{padding-right:20rem}
-    /* The running head spans the whole composition — its rule underlines
-       both the manuscript and the rail, so they read as one page. */
-    .running-head{
-      width:84rem;max-width:84rem;
-      margin-left:calc(50vw - 42rem);margin-right:0;
-    }
-    .spec-rail{
-      display:block;
-      position:fixed;top:6rem;
-      left:calc(50% + 24rem);
-      width:18rem;max-height:calc(100vh - 8rem);
-      overflow-y:auto;
-      background:#f6efdc;
-      border:1px solid var(--rule);
-      box-shadow:2px 3px 0 rgba(43,33,23,.12);
-      padding:1.1rem 1.2rem 1.2rem;
-    }
-    /* the rail holds the cards; keep Section V so the folio numbering stays intact */
-    #specimens .specimen-list{display:none}
-  }
-  .spec-rail h2{
-    font-family:'IM Fell English',serif;font-weight:400;
-    font-size:1.25rem;
-    border-bottom:2px solid var(--red-ink);
-    padding-bottom:.45rem;margin-bottom:.4rem;
-  }
-  .spec-rail .rail-note{
-    font-size:.85rem;font-style:italic;color:var(--ink-faded);
-    margin-bottom:.8rem;
-  }
-  .spec-rail .specimen-entry{
-    padding:.75rem .85rem .8rem;
-    margin-bottom:.7rem;
-    box-shadow:none;
-    background:rgba(255,250,235,.5);
-  }
-  .spec-rail .specimen-entry .spec-title{font-size:1.02rem}
-  .spec-rail .specimen-entry .spec-desc{
-    font-size:.88rem;margin-top:.25rem;
-    -webkit-line-clamp:3;
-  }
-  .spec-rail .specimen-entry .spec-status{font-size:.68rem;margin-top:.45rem;padding:.1rem .45rem}
-  .spec-rail .rail-all{
-    display:block;margin-top:.9rem;
-    font-style:italic;font-size:.95rem;
-  }
-
-  /* ---------- footnotes & colophon ---------- */
   .apparatus{
     max-width:64rem;margin:0 auto;
-    padding:2.4rem clamp(1.25rem,4vw,2.5rem) 3.5rem;
+    padding:2.2rem clamp(1.25rem,4vw,2.5rem) 3.2rem;
     border-top:3px double var(--rule);
   }
-  .apparatus .fn-list{font-size:.95rem;color:var(--ink-faded);max-width:44rem}
-  .apparatus .fn-list p{margin-bottom:.5rem}
-  .apparatus .fn-list .no{color:var(--red-ink)}
-  .colophon{
-    margin-top:2.4rem;font-size:.95rem;color:var(--ink-faded);
-    font-style:italic;max-width:44rem;
-  }
+  .apparatus .fn-list{font-size:.95rem;color:var(--ink-faded);max-width:46rem}
+  .apparatus .fn-list a{border-bottom-color:rgba(140,59,36,.4)}
+  .colophon{margin-top:1.6rem;font-size:.95rem;color:var(--ink-faded);font-style:italic;max-width:46rem}
   .colophon .coined{color:var(--ink);font-style:normal}
-  .colophon .links{margin-top:.6rem;display:flex;flex-wrap:wrap;gap:.35rem .15rem;align-items:baseline}
-  .colophon .links .sep{margin:0 .4rem;color:var(--ink-faded);font-style:normal}
-  /* ---------- circulate (share) ---------- */
+  .colophon .links{margin-top:.6rem;display:flex;flex-wrap:wrap;gap:.2rem .95rem}
   .circulate{
     max-width:64rem;margin:0 auto;
-    padding:1.6rem clamp(1.25rem,4vw,2.5rem);
+    padding:1.4rem clamp(1.25rem,4vw,2.5rem);
     border-top:1px solid var(--rule-soft);
     font-size:.98rem;color:var(--ink-faded);
-    display:flex;flex-wrap:wrap;align-items:baseline;
-    column-gap:.15rem;row-gap:.4rem;
+    display:flex;flex-wrap:wrap;align-items:center;gap:.2rem .95rem;
   }
-  .circulate .c-label{font-style:italic;margin-right:.55rem}
+  .circulate .c-label{font-style:italic;margin-right:.2rem}
   .circulate a,.circulate button{
     font-family:'EB Garamond',serif;font-size:.98rem;
     color:var(--red-ink);background:none;border:none;cursor:pointer;
-    border-bottom:1px solid rgba(140,59,36,.4);padding:0;
+    border-bottom:1px solid rgba(140,59,36,.4);
   }
-  .circulate a:hover,.circulate button:hover{border-color:var(--red-ink)}
-  .circulate .sep,.colophon .links .sep{display:none}
-  .circulate{column-gap:.95rem}
-  .colophon .links{gap:.35rem .95rem}
-  .circulate .share-bit,.colophon .links .share-bit{
-    display:inline-flex;align-items:baseline;white-space:nowrap;
-  }
+  .circulate .sep{display:none}
+  .circulate .share-bit{display:inline-flex;align-items:center}
 </style>
 </head>
 <body>
 <a class="skip" href="#top">Skip to the folio</a>
 
 <header class="running-head">
-  <a class="mark" href="#top"><img src="intercognix-mark.png" width="173" height="96" alt="">Intercognix</a>
-  <nav aria-label="Folio sections">
-    <a href="#conversation">a conversation</a>
-    <a href="#idea">the idea</a>
-    <a href="#word">the word</a>
-    <a href="#practice">the practice</a>
-    <a href="specimens.html">the catalogue</a>
-    <a href="#engine">the engine</a>
+  <a class="mark" href="index.html"><img src="intercognix-mark.png" width="173" height="96" alt="">Intercognix</a>
+  <nav aria-label="Site">
+    <a href="how-it-works.html">How it works</a>
+    <a href="specimens.html">Examples</a>
+    <a href="#conversation">The conversation</a>
+    <a href="about.html">About</a>
+    <a href="partners.html">Partners</a>
+    <a href="contact.html">Contact</a>
+    <a class="nav-cta" href="https://app.intercognix.com/request">Request access</a>
   </nav>
 </header>
 
 <main id="top">
-
-  <!-- TITLE PAGE -->
   <div class="titlepage">
-    <img class="device" src="intercognix-mark-2x.png" width="345" height="192" alt="">
-    <p class="catalogue-no">Folio the First · anno 2026</p>
-    <h1>The Unknown Between the&nbsp;Known</h1>
-    <p class="subtitle">Being an account of a territory that appears on no map — the space between things humanity has already written down — and of the word coined to name what is found there.</p>
-    <p class="dek">Hypothesis generation and cross-domain insight discovery for researchers, university partners, and R&amp;D teams.</p>
+    <p class="kicker">The Unknown Between the Known · Folio the First, anno 2026</p>
+    <h1>Don't wait for serendipity. Invite&nbsp;it.</h1>
+    <p class="dek">Intercognix is the Discovery Engine. It searches deliberately distant fields for a mechanism that fits a stuck problem, then has an independent reviewer try to break it.</p>
+    <p class="audience">For researchers, university partners, and R&amp;D teams. Access is granted to researchers.</p>
     <p class="opening-actions">
-      <a href="specimens.html">Consult the catalogue</a><span class="sep">·</span>
-      <a href="https://app.intercognix.com/">Run an expedition</a>
+      <a class="btn" href="https://app.intercognix.com/request">Request access</a>
+      <a class="btn-quiet" href="#examples">See example hypotheses</a>
     </p>
-    <p class="imprint sc">intercognix.com · a folio in one part</p>
+    <p class="imprint sc">intercognix.com · the Discovery Engine · research beta</p>
   </div>
 
-  <!-- PLATE I: A CONVERSATION -->
   <figure class="plate plate-video" id="conversation">
     <div class="frame">
       <video id="overviewVideo" controls playsinline webkit-playsinline preload="metadata" poster="intercognix-overview-poster.jpg?v=3" width="1920" height="1080" aria-labelledby="conversationCaption">
@@ -644,36 +353,112 @@
     <figcaption id="conversationCaption">Plate I. — <cite>The Untapped Potential of Human Knowledge</cite>. A conversation, 5:51.</figcaption>
     <nav class="chapters" aria-label="Chapters of the conversation">
       <span class="ch-label">Chapters</span>
-      <button type="button" data-t="7" aria-label="Play from 0:07, The Origin"><span>0:07 The Origin</span></button><span class="sep">·</span>
-      <button type="button" data-t="68" aria-label="Play from 1:08, Hidden Connections"><span>1:08 Hidden Connections</span></button><span class="sep">·</span>
-      <button type="button" data-t="127" aria-label="Play from 2:07, Scaling Criticism"><span>2:07 Scaling Criticism</span></button><span class="sep">·</span>
-      <button type="button" data-t="213" aria-label="Play from 3:33, Shared Discovery"><span>3:33 Shared Discovery</span></button><span class="sep">·</span>
-      <button type="button" data-t="237" aria-label="Play from 3:57, Early Investigations"><span>3:57 Early Investigations</span></button><span class="sep">·</span>
+      <button type="button" data-t="7" aria-label="Play from 0:07, The Origin"><span>0:07 The Origin</span></button>
+      <button type="button" data-t="68" aria-label="Play from 1:08, Hidden Connections"><span>1:08 Hidden Connections</span></button>
+      <button type="button" data-t="127" aria-label="Play from 2:07, Scaling Criticism"><span>2:07 Scaling Criticism</span></button>
+      <button type="button" data-t="213" aria-label="Play from 3:33, Shared Discovery"><span>3:33 Shared Discovery</span></button>
+      <button type="button" data-t="237" aria-label="Play from 3:57, Early Investigations"><span>3:57 Early Investigations</span></button>
       <button type="button" data-t="277" aria-label="Play from 4:37, The Vision"><span>4:37 The Vision</span></button>
     </nav>
     <p class="plate-lead">The folio may be read. It may also be heard: a host and the founder of Intercognix, on the origin of the idea, the connections hidden between disciplines, and the scrutiny a candidate must survive.</p>
   </figure>
 
-  <!-- I. THE LIBRARY -->
-  <section id="idea">
-    <div class="folio">
-      <h2><span class="numeral">I.</span>The Library Without Corridors</h2>
+  <section class="steps-home" id="how">
+    <h2><span class="numeral">I.</span>How it works</h2>
+    <p class="phase-line">Every field considered · a few searched · fewer survive the attack</p>
+    <div class="step-grid">
+      <article class="step-card">
+        <h3>Bring a stuck problem</h3>
+        <p>An expedition begins with what is unresolved, not with a hypothesis waiting for support.</p>
+      </article>
+      <article class="step-card">
+        <h3>Search distant fields</h3>
+        <p>The Discovery Engine considers every field, searches a few deliberately distant ones for a mechanism that fits, and carries it back into your terms.</p>
+      </article>
+      <article class="step-card">
+        <h3>Try to break what returns</h3>
+        <p>An independent reviewer attacks each candidate. What survives carries a measurable variable, a decisive test, and the observation that would kill it.</p>
+      </article>
+    </div>
+    <p class="more"><a href="how-it-works.html">Read how the Discovery Engine works</a></p>
+  </section>
 
-      <p class="margin-note">every fact is known; the relationships were never built</p>
-      <p class="main">Picture everything humanity has written as one vast library. Medicine in one wing, physics in another; history, law, finance and literature each in its own hall, meticulously catalogued. Now notice what the library does not contain: corridors. A historian rarely reads an obscure pharmacology paper. A physicist rarely meets an observation buried in ancient poetry. No single mind has ever stood in two halls at once.</p>
+  <section class="cards" id="examples">
+    <h2><span class="numeral">II.</span>Example hypotheses</h2>
+    <p class="phase-line" id="specimens">Each specimen is a candidate, not a finding. The complete catalogue is kept separately.</p>
+    <div class="card-grid">
+      <a class="hyp-card" href="intercognix-0055.html">
+        <p class="fields">Numismatics × Drug discovery</p>
+        <h3>The Die Known From One Coin</h3>
+        <p>A mint’s unseen dies, and a pipeline crowded onto the same targets, may be one measurement of how far a common stock has been worked through.</p>
+        <p class="test">The test: whether the singleton count adds anything Carter’s coins-per-die rule does not already publish as assets per target.</p>
+      </a>
+      <a class="hyp-card" href="intercognix-0054.html">
+        <p class="fields">Historical syntax × Drug discovery</p>
+        <h3>The Pace Every Context Keeps</h3>
+        <p>A construction that gains at one rate in every kind of sentence may share a clock with a drug mechanism spreading across tumour types.</p>
+        <p class="test">The test: whether indications that responded early gained faster, which would break the claim of one underlying rate.</p>
+      </a>
+      <a class="hyp-card" href="intercognix-0026.html">
+        <p class="fields">Contract law × Drug discovery</p>
+        <h3>The Clause the Pencil Can Reach</h3>
+        <p>Where the only permitted repair is deletion, a chemical series may be killed less by the size of a liability than by whether that liability can be excised.</p>
+        <p class="test">The test: whether excisability collapses into how far the liability tracks lipophilicity, a measure the field already uses.</p>
+      </a>
+      <a class="hyp-card" href="intercognix-0008.html">
+        <p class="fields">Deep-sea benthic ecology × Oncology</p>
+        <h3>The Feast That Chooses the Survivors</h3>
+        <p>A whale fall on the abyssal floor and a tumour under treatment may pass through the same three stages, which would make the second predictable.</p>
+        <p class="test">The test: whether clonal emergence after treatment is stochastic, or maps only onto alterations already present before debulking.</p>
+      </a>
+      <a class="hyp-card" href="intercognix-0001.html">
+        <p class="fields">Developmental evolutionary biology × Constitutional jurisprudence</p>
+        <h3>The Unwritten Shock Absorbers</h3>
+        <p>Durable systems may carry unwritten buffers around a core script, from canalized development to constitutional penumbras.</p>
+        <p class="test">The test: whether constitutional survival tracks statutory precision or ease of amendment, rather than unwritten buffering structure.</p>
+      </a>
+      <a class="hyp-card" href="intercognix-0051.html">
+        <p class="fields">Law × Drug discovery</p>
+        <h3>The Application That May Be Made Again</h3>
+        <p>A status obtainable by repeated asking may be carried by the number of attempts, not by the condition being read.</p>
+        <p class="test">The test: whether the therapy works about as well below the eligibility threshold as above it.</p>
+      </a>
+    </div>
+    <p class="more"><a href="specimens.html">Consult the complete Intercognix Catalogue</a></p>
+  </section>
 
-      <p class="margin-note">cf. Swanson, 1986<sup class="fn">1</sup> — fish oil &amp; Raynaud's</p>
-      <p class="main">That such corridors exist is not conjecture. In the 1980s the information scientist Don Swanson examined two bodies of medical literature that had developed independently — one on dietary fish oil, the other on Raynaud's phenomenon. Neither contained an answer. Considered together, they suggested a connection nobody had recognized, one that later clinical investigation supported.<sup class="fn">1</sup> The clues had been in plain sight: not inside any single document, but between literatures that had barely spoken.</p>
-
-      <p class="margin-note">humans run out of lifetime</p>
-      <p class="main">Swanson walked his corridor by hand, one literature at a time, in a library of millions of halls. Today we are converting human knowledge into embeddings — shared computational spaces in which ideas from utterly different disciplines become comparable at scales no individual could approach. For the first time, the corridors can be searched. All of them. At once.</p>
-
-      <p class="margin-note">the question this folio exists to ask</p>
-      <p class="main"><em>What is in there that nobody knows to ask about?</em> Every prompt we type is bounded by our own imagination. We have built extraordinary machines for answering questions, and barely begun building machines that discover questions which do not yet exist.</p>
+  <section class="offer" id="engine">
+    <h2><span class="numeral">III.</span>Who it is for</h2>
+    <div class="offer-box">
+      <p>Access is granted to researchers. The Discovery Engine is in beta and in active development; the people running expeditions now are shaping what it becomes.</p>
+      <p>Beta access is free. Nothing is charged for research use while the engine is in beta. Research beta access is currently provided at no charge.</p>
+      <p>Your <b>research, data, results, discoveries, and inventions remain yours.</b> The hypotheses an expedition produces are yours — to test, to discuss, to put in a grant, to publish.</p>
+      <p>What is asked in return:</p>
+      <ul>
+        <li>Put the result under real scrutiny. If you investigate something Intercognix surfaces, share what happened — what held up, what failed, what was already known, and what the engine may have missed.</li>
+        <li>Credit Intercognix where it meaningfully contributes, in the form appropriate to the venue.</li>
+      </ul>
+      <p>Not a summary. Not an answer. A proposal you can test — or discard in an afternoon.</p>
+      <p><a class="btn" href="https://app.intercognix.com/request">Request access</a></p>
     </div>
   </section>
 
-  <!-- PLATE II: THE CORRIDOR -->
+  <section id="idea">
+    <div class="folio">
+      <h2><span class="numeral">IV.</span>The idea</h2>
+      <p class="margin-note">every fact is known; the relationships were never built</p>
+      <p class="main">Picture everything humanity has written as one vast library, each discipline in its own hall. What the library does not contain is corridors. In 1986 Don Swanson read two medical literatures that had never cited each other — dietary fish oil, and Raynaud’s phenomenon — and found a connection later clinical investigation supported.<sup class="fn">1</sup> The clues sat between literatures that had barely spoken.</p>
+      <p class="margin-note" id="word">there was no word for X</p>
+      <p class="main">A is known. B is known. The bridge implies something else, X, which was never stored in either hall. What do we call X before anyone has proven it?</p>
+      <div class="catalog-card">
+        <div class="term">Intercognix</div>
+        <p class="etym"><span class="sc">inter</span>, between · <span class="sc">cogni</span>, knowing · <span class="sc">x</span>, the unknown</p>
+        <p><b>n.</b> A candidate insight discoverable through previously unrecognized relationships among independently known things.</p>
+      </div>
+      <p class="main">The longer account — the library, the shape of a bridge, and why a prompt alone is not the method — is kept in <a href="how-it-works.html">How it works</a> and <a href="about.html">About</a>.</p>
+    </div>
+  </section>
+
   <figure class="plate plate-corridor">
     <div class="frame">
       <picture>
@@ -684,281 +469,41 @@
     <figcaption>Plate II. — The unlit corridor. Two known things, and the bridge nobody had seen.</figcaption>
   </figure>
 
-  <!-- II. THE SHAPE -->
-  <section>
-    <div class="folio">
-      <h2><span class="numeral">II.</span>The Shape of the Thing</h2>
-
-      <p class="margin-note">A and B are old; the bridge is not</p>
-      <p class="main">A is known. B is known. Nothing individually is new. But nobody has seen the bridge — and the moment it becomes visible, it implies something else. Call it X. It was never stored in A, never stored in B; possibly it was never written down in human history. Yet it becomes cleanly inferable the instant A and B are held in the same frame.</p>
-
-      <figure class="figure-block" id="fig2">
-        <button type="button" aria-label="Reveal what the bridge between A and B implies">
-          <svg viewBox="0 0 460 150" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect class="fig-node" x="28" y="42" width="52" height="66"/>
-            <text class="fig-label" x="54" y="82" text-anchor="middle">A</text>
-            <rect class="fig-node" x="380" y="42" width="52" height="66"/>
-            <text class="fig-label" x="406" y="82" text-anchor="middle">B</text>
-            <path class="fig-bridge" d="M 80 66 C 180 108, 280 108, 380 66"/>
-            <g class="fig-x">
-              <circle cx="230" cy="98" r="27"/>
-              <text x="230" y="108" text-anchor="middle">X</text>
-            </g>
-          </svg>
-        </button>
-        <figcaption id="figCap">Fig. 2. — Two known things and the bridge. <span style="color:var(--red-ink)">Touch the figure.</span></figcaption>
-      </figure>
-
-      <p class="margin-note">there was no word for X</p>
-      <p class="main">What do we call X before anyone has proven it? It is not a forgotten fact awaiting retrieval, and it is emphatically not a machine's invention promoted to truth. It is a stranger thing: an implication of what humanity already knows, that humanity has never known. There was no word for that. So one was coined.</p>
-    </div>
-  </section>
-
-  <!-- III. THE WORD -->
-  <section class="card-wrap" id="word">
-    <h2 class="card-head-title"><span class="numeral">III.</span>The Word</h2>
-    <div class="catalog-card">
-      <div class="head">
-        <span class="term">Intercognix</span>
-        <span class="class-no">n. · coined 2026</span>
-      </div>
-      <p class="etym"><span class="sc">inter</span>, between · <span class="sc">cogni</span>, knowing · <span class="sc">x</span>, the unknown</p>
-      <p class="def"><b>A candidate insight discoverable through previously unrecognized relationships among independently known things.</b></p>
-      <span class="punch" aria-hidden="true"></span>
-    </div>
-
-    <div class="ledger">
-      <div class="yes">
-        <h3>It is</h3>
-        <ul>
-          <li>a candidate — unproven until validated</li>
-          <li>an implication of what is already known</li>
-          <li>discoverable only through relationships</li>
-        </ul>
-      </div>
-      <div class="no">
-        <h3>It is not</h3>
-        <ul>
-          <li>retrieval of a forgotten fact</li>
-          <li>a hallucination promoted to truth</li>
-          <li>knowledge, until it survives scrutiny</li>
-        </ul>
-      </div>
-    </div>
-
-    <p class="caveat">Candidate is the operative word. Most intercognix candidates will collapse under evidence, prior-art checks and expert scrutiny — and they should. The one in a million that survives becomes something extraordinary: a discovery nobody was looking for, exposed inside humanity's own accumulated knowledge.</p>
-  </section>
-
-  <!-- IV. THE PRACTICE -->
-  <section id="practice">
-    <div class="folio">
-      <h2><span class="numeral">IV.</span>The Practice</h2>
-
-      <p class="margin-note">relevance finds the expected; surprise finds the new</p>
-      <p class="main">How do you search for something you don't know exists? You cannot ask for the answer — no one yet knows the question. Traditional search optimizes for relevance; this hunt optimizes for productive surprise. Carry the following instruction into your next session with an advanced language model:</p>
-
-      <div class="slip">
-        <p id="promptText">"Find concepts from maximally distant disciplines that occupy unexpectedly nearby semantic territory. Ignore obvious relationships. For each unexpected proximity, determine what underlying principle might explain it. Then tell me what question becomes possible only when these concepts are considered together — and what evidence would validate or falsify it."</p>
-        <button class="copy-btn" id="copyBtn" type="button">Copy the instruction</button>
-      </div>
-
-      <p class="margin-note">the changed relationship</p>
-      <p class="main">Notice what the instruction does. It never asks the machine for an answer; it asks the machine to find something worth asking about. Don't just ask for answers. Ask what deserves a question. The corridors are unlit — and for the first time, we may be building a lantern that fits.</p>
-    </div>
-  </section>
-
-  <!-- V. THE SPECIMENS -->
-  <!-- Scale note: THIS list is the single source for both the bottom section
-       (narrow screens) and the right-hand specimen rail (wide screens) — the
-       rail copies these entries automatically. Keep the NEWEST eight entries here;
-       the complete, searchable catalogue lives in specimens.html.
-       When a new candidate is added: (1) add its row in specimens.html,
-       (2) add its card at the TOP of this list, trimming the oldest past 8. -->
-  <section id="specimens">
-    <div class="folio">
-      <h2><span class="numeral">V.</span>The Specimens</h2>
-
-      <p class="margin-note">the catalogue grows; every entry remains a candidate until scrutiny says otherwise</p>
-      <p class="main">The practice above produces candidates, and candidates are recorded. Each specimen is entered with its two halls, its bridge, and the test that could break it. The eight most recent entries follow; the complete catalogue is kept separately, and it is built to grow.</p>
-
-      <div class="specimen-list">
-        <a class="specimen-entry" href="intercognix-0055.html">
-          <span class="spec-no">Intercognix &#8470; 0055</span>
-          <span class="spec-title">The Die Known From One Coin</span>
-          <span class="spec-desc">What the numismatist&#8217;s die study, in which the coins that repeat a die already seen are the only evidence of how many dies a mint used, and the share of the sample known from a single coin is the chance that the next coin found will show a new die, and the crowding of drug pipelines onto the same targets, where the repeats are counted as herding and the targets pursued once as novelty, may share &#8212; and why the scarcity of new targets and the crowding of old ones may be one measurement taken twice, with herding only the shortfall of new targets against what the repeats already forecast.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-
-        <a class="specimen-entry" href="intercognix-0054.html">
-          <span class="spec-no">Intercognix &#8470; 0054</span>
-          <span class="spec-title">The Pace Every Context Keeps</span>
-          <span class="spec-desc">What the constant rate of historical syntax, by which a new construction such as the English auxiliary <em>do</em> gains at the same rate in every kind of sentence, however far ahead it stands in some of them, because one grammar is changing and the sentences only show it, and the spread of a drug mechanism across tumour types, counted trial by trial and read indication by indication as a verdict on each, may share &#8212; and why the number of trials in an indication may be no more than a starting level multiplied by a common clock, until that indication&#8217;s line has been seen to bend on a result of its own.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-
-        <a class="specimen-entry" href="intercognix-0053.html">
-          <span class="spec-no">Intercognix &#8470; 0053</span>
-          <span class="spec-title">The Path That Misses the Origin</span>
-          <span class="spec-desc">What the stepwise demagnetisation of a rock, in which the magnetisation is stripped away in stages and the direction of the path it traces, and not the amount remaining at any stage, says whether something more stable lies beneath, and the withdrawal of a drug at the end of a trial, where the benefit remaining on a summed scale after two weeks is all that is read, may share &#8212; and why a washout too short to be complete may still show, in whether the retreat of the benefit across the domains of the scale is aimed at zero, the part of it that is not being removed.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-
-        <a class="specimen-entry" href="intercognix-0052.html">
-          <span class="spec-no">Intercognix &#8470; 0052</span>
-          <span class="spec-title">The Failure That Only Came Sooner</span>
-          <span class="spec-desc">What the demographer&#8217;s tempo effect, by which the total fertility rate, a sum of one year&#8217;s rates that no woman lives through, falls while births are only being postponed and recovers when the postponement slows, by a factor fixed by the speed of the change and not by the age reached, and the likelihood of approval, a product of one decade&#8217;s phase ratios that no programme lives through, may share &#8212; and why an industry that learns to stop its failures sooner must record a falling success rate for as long as it goes on learning.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-
-        <a class="specimen-entry" href="intercognix-0051.html">
-          <span class="spec-no">Intercognix &#8470; 0051</span>
-          <span class="spec-title">The Application That May Be Made Again</span>
-          <span class="spec-desc">What the law of successive applications for habeas corpus, in which a refusal precludes nothing because the question is whether a restraint is lawful now, while a discharge is final and unappealable, so that an applicant need win once and a custodian must win every time &#8212; and which answered this not by improving the hearing but by admitting a later application only on evidence that could not have been produced before, and by requiring that the earlier ones be disclosed &#8212; and a stratifying biomarker read at the boundary its assay reproduces worst, which may be tested again after every negative result and confers eligibility for good on one positive at any attempt, may share: a status obtainable by repeated asking is carried by the number of attempts and the spread between readings rather than by the condition being read, so the population treated differs from the cohort in which the benefit was measured by exactly the share qualified late &#8212; and the ordinal of the qualifying test, a line no pathology report contains, may be the covariate that measures the difference.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-
-        <a class="specimen-entry" href="intercognix-0050.html">
-          <span class="spec-no">Intercognix &#8470; 0050</span>
-          <span class="spec-title">The Test That Takes Them in Turn</span>
-          <span class="spec-desc">What the splitting of an evolution equation, where taking two concurrent mechanisms in turn costs an error fixed by the commutator between them and falls an order under symmetrisation, and the two-stage dissolution test, which takes gastric and intestinal conditions in turn on a dose the body subjects to both at once, may share &mdash; and why the one run that reverses the order, resembling no gut, may be the only measurement of what the staging costs.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-
-        <a class="specimen-entry" href="intercognix-0049.html">
-          <span class="spec-no">Intercognix &#8470; 0049</span>
-          <span class="spec-title">The Heat No Later Step Undoes</span>
-          <span class="spec-desc">What the thermal budget of a semiconductor process flow, which forces a fabrication line to take its hottest steps first because nothing later restores a tolerance already spent, and the optimisation of a chemical series, which takes its objectives in order of importance and finds itself locked out of the properties it left until last, may share &mdash; and why the order of objectives may be fixed by the latitude each one requires rather than by which of them matters most.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-
-        <a class="specimen-entry" href="intercognix-0048.html">
-          <span class="spec-no">Intercognix &#8470; 0048</span>
-          <span class="spec-title">The Count the Catalogue Cannot Give</span>
-          <span class="spec-desc">What the measurement of identification-set fairness, in which the number of genuine alternatives a set offered is read not from its catalogue but from the choices of participants given the selecting description and denied the answer &mdash; the mock-witness procedure behind the functional size of Wells, Leippe and Ostrom and the effective size of Malpass, on which a set of six members can be functioning as two &mdash; and the primary screening hit, whose weight is quoted against a deck of a million compounds while the target-free run that could say how many of them the readout would ever select is used only to strike compounds off, may share: a selection is worth the alternatives it declined, that number belongs to readout and set jointly and so appears in no catalogue of contents, and the one experiment that reports it has already been paid for and its informative part discarded.</span>
-          <span class="spec-status">candidate &#183; unvalidated</span>
-        </a>
-      </div>
-
-      <p class="browse-all"><a href="specimens.html">Consult the complete Intercognix Catalogue</a></p>
-    </div>
-  </section>
-
-  <!-- VI. THE ENGINE -->
-  <section id="engine">
-    <div class="folio">
-      <h2><span class="numeral">VI.</span>The Engine</h2>
-
-      <p class="margin-note">the instrument that found the specimens above is now running, and it will take your problem instead of ours</p>
-
-      <p class="main">Every candidate in the catalogue was found the same way. Not by a reader who happened to hold two literatures at once — that is serendipity, and serendipity cannot be commissioned — but by a machine built to hold thousands of them at once, and to go looking on purpose. That machine now exists outside these pages.</p>
-
-      <p class="main">An expedition begins where the work has stopped: a problem stated as unresolved phenomena rather than as a hypothesis waiting for support. The engine reads across domains that have never cited one another, proposes the bridges, and then turns on them — each candidate met with the prior art that may already have answered it, the evidence for and against, and the experiment that would break it. What returns is a short list that survived the attack, and a plain account of why the rest did not.</p>
-
-      <div class="engine-notice">
-        <span class="now sc">Now open · research beta</span>
-        <h3>Bring us a problem that refuses to move.</h3>
-
-        <p>Intercognix is now open for beta exploration.</p>
-
-        <p>We are looking for researchers, scientists, engineers, and domain experts working on questions that have resisted the obvious paths — where the literature has stopped yielding useful directions, established explanations do not quite fit, or something simply refuses to add up.</p>
-
-        <p>Bring that problem to Intercognix.</p>
-
-        <p>The engine explores beyond the usual boundaries of a field, looking for connections, mechanisms, and candidate hypotheses that may not normally meet.</p>
-
-        <p class="beat">What it produces is not an answer.</p>
-        <p class="beat">It is something to examine.</p>
-
-        <h4>Then comes the part that matters: try to break it.</h4>
-
-        <p class="beat">Tell us what is wrong.</p>
-        <p class="beat">Tell us what is already known.</p>
-        <p class="beat">Tell us what does not survive contact with the field.</p>
-
-        <p>And if something makes you stop, look twice, or ask a question you were not asking before — tell us that too.</p>
-
-        <p class="engine-ladder">A failed hypothesis is useful.<br>
-          A plausible one is interesting.<br>
-          <b>One that survives serious scrutiny is something else entirely.</b></p>
-
-        <p class="engine-cta"><a class="engine-open" href="https://app.intercognix.com/">Challenge the Engine<span class="arrow">→</span></a>
-          <span class="engine-url">app.intercognix.com</span></p>
-
-        <p class="engine-free">Research beta access is currently provided at no charge.</p>
-
-        <hr class="engine-rule">
-
-        <h4>What we ask in return is simple.</h4>
-
-        <ul class="engine-asks">
-          <li><b>Put the result under real scrutiny.</b> If you investigate something Intercognix surfaces, share what happened — what held up, what failed, what was already known, and what the engine may have missed.</li>
-          <li><b>Credit Intercognix where it meaningfully contributes.</b> If an Intercognix-generated hypothesis, connection, or direction contributes materially to published work, acknowledge its use in the form appropriate to the venue.</li>
-        </ul>
-
-        <p class="engine-yours">Your <b>research, data, results, discoveries, and inventions remain yours.</b></p>
-      </div>
-    </div>
+  <section class="about-strip" id="about">
+    <h2><span class="numeral">V.</span>About and contact</h2>
+    <p>Intercognix was coined by Jay Gontu, founder of Intercognix, in 2026. This folio is the public record of the idea; the Discovery Engine is the instrument that searches for it.</p>
+    <p>Write to <a href="mailto:connect@intercognix.com">connect@intercognix.com</a>, or read <a href="about.html">About</a>, <a href="partners.html">Partners</a>, and <a href="contact.html">Contact</a>.</p>
   </section>
 </main>
 
-<!-- FOOTNOTES & COLOPHON -->
-<aside class="circulate" data-share-text="There is a territory no one has ever visited. It sits between things we already know. Intercognix — the unknown between the known.">
-  <span class="c-label">Circulate this:</span><span class="share-bit"><a data-net="linkedin" target="_blank" rel="noopener" href="#">LinkedIn</a></span><span class="share-bit"><span class="sep">·</span><a data-net="x" target="_blank" rel="noopener" href="#">X</a></span><span class="share-bit"><span class="sep">·</span><a data-net="facebook" target="_blank" rel="noopener" href="#">Facebook</a></span><span class="share-bit"><span class="sep">·</span><a data-net="whatsapp" target="_blank" rel="noopener" href="#">WhatsApp</a></span><span class="share-bit"><span class="sep">·</span><a data-net="reddit" target="_blank" rel="noopener" href="#">Reddit</a></span><span class="share-bit"><span class="sep">·</span><a data-net="email" href="#">Email</a></span><span class="share-bit"><span class="sep">·</span><button type="button" data-net="copy">Copy link</button></span>
+<aside class="circulate" data-share-text="Don't wait for serendipity. Invite it. Intercognix — the Discovery Engine.">
+  <span class="c-label">Circulate this:</span>
+  <span class="share-bit"><a data-net="linkedin" target="_blank" rel="noopener" href="#">LinkedIn</a></span>
+  <span class="share-bit"><a data-net="x" target="_blank" rel="noopener" href="#">X</a></span>
+  <span class="share-bit"><a data-net="facebook" target="_blank" rel="noopener" href="#">Facebook</a></span>
+  <span class="share-bit"><a data-net="whatsapp" target="_blank" rel="noopener" href="#">WhatsApp</a></span>
+  <span class="share-bit"><a data-net="reddit" target="_blank" rel="noopener" href="#">Reddit</a></span>
+  <span class="share-bit"><a data-net="email" href="#">Email</a></span>
+  <span class="share-bit"><button type="button" data-net="copy">Copy link</button></span>
 </aside>
 
 <footer class="apparatus">
   <div class="fn-list">
-    <p><span class="no">1.</span> Swanson, D. R., "Fish Oil, Raynaud's Syndrome, and Undiscovered Public Knowledge," <em>Perspectives in Biology and Medicine</em>, 30(1), 1986. Swanson named the phenomenon of implicit connections across non-interacting literatures; Intercognix names the candidate insight itself, now searchable at machine scale.</p>
+    <p><span class="no">1.</span> Swanson, D. R., “Fish Oil, Raynaud's Syndrome, and Undiscovered Public Knowledge,” <a href="https://doi.org/10.1353/pbm.1986.0008"><em>Perspectives in Biology and Medicine</em></a>, 30(1), 1986. Swanson named the phenomenon of implicit connections across non-interacting literatures; Intercognix names the candidate insight itself.</p>
   </div>
   <div class="colophon">
     <p><span class="coined">Intercognix was coined by Jay Gontu, 2026.</span> This folio is its record.</p>
     <p>© 2026 Intercognix · Every specimen remains a candidate until validated.</p>
-    <p class="links"><span class="share-bit"><a href="https://app.intercognix.com/">Run an expedition</a></span><span class="share-bit"><span class="sep">·</span><a href="specimens.html">The Intercognix Catalogue</a></span><span class="share-bit"><span class="sep">·</span><a href="#conversation">Hear the conversation</a></span></p>
+    <p class="links">
+      <a href="https://app.intercognix.com/request">Request access</a>
+      <a href="specimens.html">Examples</a>
+      <a href="#conversation">The conversation</a>
+      <a href="contact.html">Contact</a>
+    </p>
   </div>
 </footer>
 
-
-<!-- SPECIMEN RAIL — do not edit entries here. It fills itself from the
-     Section V list below, so new specimens are added in ONE place only. -->
-<aside class="spec-rail" id="specRail" aria-label="Recent specimens">
-  <h2>The Intercognix Catalogue</h2>
-  <p class="rail-note">newest candidates entered</p>
-  <div id="railList"></div>
-  <a class="rail-all" href="specimens.html">Consult the complete Intercognix Catalogue</a>
-</aside>
-
 <script>
-  // Populate the rail from the Section V list (single source of truth)
-  (function(){
-    var src = document.querySelector('#specimens .specimen-list');
-    var dst = document.getElementById('railList');
-    if (src && dst) dst.innerHTML = src.innerHTML;
-  })();
-</script>
-
-<script>
-  const fig = document.getElementById('fig2');
-  const cap = document.getElementById('figCap');
-  fig.querySelector('button').addEventListener('click', () => {
-    fig.classList.add('revealed');
-    cap.innerHTML = 'Fig. 2. — X was never stored in A, never stored in B. It was waiting between them.';
-  });
-
-  const btn = document.getElementById('copyBtn');
-  btn.addEventListener('click', async () => {
-    const text = document.getElementById('promptText').textContent.replace(/^"|"$/g,'');
-    try {
-      await navigator.clipboard.writeText(text);
-      btn.textContent = 'Copied';
-      setTimeout(() => { btn.textContent = 'Copy the instruction'; }, 2200);
-    } catch (e) {
-      btn.textContent = 'Select and copy above';
-    }
-  });
-</script>
-<script>
-  // Chapter jumps for the conversation: seek, then play from the chosen mark.
-  // The active chapter follows playback so the folio keeps its place.
   (function(){
     var video = document.getElementById('overviewVideo');
     var nav = document.querySelector('.chapters');
@@ -1005,36 +550,8 @@
       if (plate) plate.classList.remove('is-seeking');
     });
   })();
-
-  // Running-head orientation: mark the section now in view.
-  (function(){
-    var links = Array.prototype.slice.call(document.querySelectorAll('.running-head nav a[href^="#"]'));
-    if (!links.length || !('IntersectionObserver' in window)) return;
-    var map = {};
-    links.forEach(function(a){
-      var id = a.getAttribute('href').slice(1);
-      var el = document.getElementById(id);
-      if (el) map[id] = a;
-    });
-    var visible = {};
-    var observer = new IntersectionObserver(function(entries){
-      entries.forEach(function(entry){
-        visible[entry.target.id] = entry.isIntersecting ? entry.intersectionRatio : 0;
-      });
-      var best = null, score = 0;
-      Object.keys(map).forEach(function(id){
-        if ((visible[id] || 0) > score){ score = visible[id]; best = id; }
-      });
-      links.forEach(function(a){
-        if (best && a === map[best]) a.setAttribute('aria-current', 'true');
-        else a.removeAttribute('aria-current');
-      });
-    }, { rootMargin: '-20% 0px -55% 0px', threshold: [0, 0.15, 0.4, 0.7] });
-    Object.keys(map).forEach(function(id){ observer.observe(document.getElementById(id)); });
-  })();
 </script>
 <script>
-  // Circulate: builds share links from data-share-text + the canonical URL.
   (function(){
     var el = document.querySelector('.circulate');
     if (!el) return;

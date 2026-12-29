@@ -30,8 +30,12 @@ const add = (file, priority, changefreq) => {
   pages.push({ file, priority, changefreq, lastmod: gitDate(file) });
 };
 
-// The folio first, then the catalogue, then every specimen newest-numbered first.
+// The folio first, then the public pages, then the catalogue, then every specimen newest-numbered first.
 add("index.html", "1.0", "weekly");
+add("how-it-works.html", "0.9", "monthly");
+add("about.html", "0.7", "monthly");
+add("partners.html", "0.7", "monthly");
+add("contact.html", "0.7", "monthly");
 add("specimens.html", "0.9", "daily");
 
 const specimens = fs.readdirSync(ROOT)

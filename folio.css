@@ -1,0 +1,150 @@
+/* Shared folio chrome: running head, actions, tap targets, specimen aids. */
+.running-head{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:.8rem 1.2rem;
+  max-width:64rem;margin:0 auto;
+  padding:.85rem clamp(1.25rem,4vw,2.5rem);
+  border-bottom:1px solid var(--rule, rgba(43,33,23,.28));
+  font-size:.95rem;color:var(--ink-faded, #6f5f4b);
+}
+.running-head .mark{
+  font-family:'IM Fell English',serif;font-size:1.1rem;
+  color:var(--ink, #2b2117);border:none;white-space:nowrap;flex-shrink:0;
+  display:inline-flex;align-items:center;min-height:40px;
+}
+.running-head .mark img{height:1.6rem;width:auto;vertical-align:middle;margin:-.15rem .55rem 0 0}
+.running-head nav{
+  display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;
+  gap:.15rem .15rem;
+}
+.running-head nav a{
+  border:none;color:var(--ink-faded, #6f5f4b);
+  margin-left:0;font-style:italic;font-size:.95rem;
+  display:inline-flex;align-items:center;
+  min-height:40px;padding:.35rem .55rem;
+}
+.running-head nav a:hover,
+.running-head nav a[aria-current="page"],
+.running-head nav a[aria-current="true"]{color:var(--red-ink, #8c3b24)}
+.running-head nav a[aria-current="page"],
+.running-head nav a[aria-current="true"]{border-bottom:1px solid rgba(140,59,36,.45)}
+.running-head nav a.nav-cta{
+  font-style:normal;font-variant:small-caps;letter-spacing:.04em;
+  color:var(--ink, #2b2117);background:var(--gold-bright, #c9992f);
+  border:1px solid var(--ink, #2b2117);
+  padding:.35rem .8rem;margin-left:.35rem;
+  box-shadow:2px 2px 0 rgba(43,33,23,.18);
+}
+.running-head nav a.nav-cta:hover{background:var(--ink, #2b2117);color:var(--paper, #efe6d0)}
+@media(max-width:640px){
+  .running-head .mark img{height:1.3rem;margin-right:.4rem}
+}
+@media(max-width:860px){
+  .running-head{flex-wrap:wrap;align-items:flex-start}
+  .running-head nav{width:100%;justify-content:flex-start}
+}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:44px;padding:.55rem 1.15rem;
+  border:1px solid var(--ink, #2b2117);
+  font-family:'IM Fell English',serif;font-size:1.15rem;line-height:1.2;
+  color:var(--ink, #2b2117);background:var(--gold-bright, #c9992f);
+  box-shadow:3px 3px 0 rgba(43,33,23,.22);
+  text-decoration:none;
+}
+.btn:hover{background:var(--ink, #2b2117);color:var(--paper, #efe6d0);border-color:var(--ink, #2b2117)}
+.btn-quiet{
+  display:inline-flex;align-items:center;min-height:44px;
+  font-style:italic;padding:.35rem 0;
+}
+
+.site-colophon .f-links a,
+.circulate a,.circulate button,
+.chapters button,
+.specimen-pager a,
+.in-page a,
+.glance a{
+  min-height:40px;
+}
+.circulate a,.circulate button,
+.chapters button,
+.site-colophon .f-links a,
+.specimen-pager a,
+.in-page a{
+  display:inline-flex;align-items:center;
+}
+.chapters button{padding:.45rem .15rem}
+.site-colophon .f-links a{padding:.2rem 0}
+
+.specimen-pager{
+  max-width:64rem;margin:0 auto;
+  padding:.7rem clamp(1.25rem,4vw,2.5rem);
+  display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center;
+  border-bottom:1px solid var(--rule-soft, rgba(43,33,23,.14));
+  font-style:italic;
+}
+.specimen-pager .grow{margin-left:auto}
+
+.glance,.in-page,.close-cta{
+  max-width:42rem;margin:0 auto 1.4rem;
+  padding:0 clamp(1.25rem,4vw,2.5rem);
+}
+.glance-box,.in-page,.close-cta-box{
+  border:1px solid var(--rule, rgba(43,33,23,.28));
+  background:#f6efdc;
+  padding:1.1rem 1.25rem 1.2rem;
+}
+.glance-kicker,.in-page .toc-label,.close-cta .sc{
+  display:block;font-variant:small-caps;letter-spacing:.08em;
+  color:var(--red-ink, #8c3b24);font-size:.82rem;margin-bottom:.45rem;
+}
+.glance-fields{
+  font-family:'IM Fell English',serif;font-size:1.25rem;
+  margin-bottom:.7rem;
+}
+.glance dl{display:grid;grid-template-columns:8.5rem 1fr;gap:.35rem .8rem;font-size:1rem}
+.glance dt{color:var(--ink-faded, #6f5f4b);font-style:italic}
+.glance dd{margin:0}
+@media(max-width:560px){
+  .glance dl{grid-template-columns:1fr}
+  .glance dt{margin-top:.35rem}
+}
+.in-page ol{margin:.2rem 0 0 1.2rem}
+.in-page li{margin:.15rem 0}
+.close-cta{padding-bottom:2.2rem}
+.close-cta p{margin-bottom:.8rem}
+.close-cta .actions{display:flex;flex-wrap:wrap;gap:.7rem 1.1rem;align-items:center}
+
+.page-main{max-width:64rem;margin:0 auto;padding:0 0 2rem}
+.page-title{
+  max-width:64rem;margin:0 auto;
+  padding:clamp(1.6rem,4vh,2.6rem) clamp(1.25rem,4vw,2.5rem) 1.2rem;
+}
+.page-title .kicker{font-style:italic;color:var(--ink-faded, #6f5f4b);font-size:.95rem}
+.page-title h1{
+  font-family:'IM Fell English',serif;font-weight:400;
+  font-size:clamp(2rem,5vw,3.2rem);line-height:1.08;margin-top:.45rem;
+  max-width:18ch;
+}
+.page-title .dek{margin-top:.8rem;max-width:46ch;font-size:1.08rem}
+.mail-block{
+  border:1px solid var(--ink, #2b2117);
+  outline:1px solid var(--rule, rgba(43,33,23,.28));
+  outline-offset:5px;
+  background:rgba(255,252,243,.55);
+  padding:1.4rem 1.5rem;
+  margin:1.2rem 0;
+}
+.mail-block a.mail{
+  font-family:'IM Fell English',serif;font-size:clamp(1.4rem,3vw,1.9rem);
+  border:none;
+}
+.steps{display:grid;gap:1rem;margin:1rem 0 1.4rem}
+.step{
+  border:1px solid var(--rule, rgba(43,33,23,.28));
+  background:rgba(255,250,235,.45);
+  padding:1rem 1.15rem;
+}
+.step .numeral{color:var(--red-ink, #8c3b24);margin-right:.45rem;font-family:'IM Fell English',serif}
+.step h3{font-family:'IM Fell English',serif;font-weight:400;font-size:1.3rem;margin-bottom:.35rem}

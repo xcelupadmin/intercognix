@@ -291,26 +291,31 @@
   .circulate .sep{display:none}
   .circulate .share-bit{display:inline-flex;align-items:baseline;white-space:nowrap}
   .site-colophon .f-links{display:flex;flex-wrap:wrap;gap:.35rem .95rem}
+
+  .consult input{min-height:44px}
+  .lg-item{width:100%;background:none;border:none;cursor:pointer;text-align:left;font:inherit;min-height:40px;padding:.15rem 0}
+  .lg-item[aria-pressed="true"] .lg-name{color:var(--red-ink)}
+  .filter-note{max-width:64rem;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem) .6rem;font-style:italic;color:var(--ink-faded);font-size:.95rem}
 </style>
+<link rel="stylesheet" href="folio.css">
 </head>
 <body>
 <a class="skip" href="#catalogue">Skip to the catalogue</a>
 
 <header class="running-head">
   <a class="mark" href="index.html"><img src="intercognix-mark.png" width="173" height="96" alt="">Intercognix</a>
-  <nav aria-label="Folio sections">
-    <a href="index.html#conversation">a conversation</a>
-    <a href="index.html#idea">the idea</a>
-    <a href="index.html#word">the word</a>
-    <a href="index.html#practice">the practice</a>
-    <a href="specimens.html" aria-current="page">the catalogue</a>
-    <a href="index.html#engine">the engine</a>
+  <nav aria-label="Site">
+    <a href="how-it-works.html">How it works</a>
+    <a href="specimens.html" aria-current="page">Examples</a>
+    <a href="index.html#conversation">The conversation</a>
+    <a href="about.html">About</a>
+    <a href="partners.html">Partners</a>
+    <a href="contact.html">Contact</a>
+    <a class="nav-cta" href="https://app.intercognix.com/request">Request access</a>
   </nav>
 </header>
 
-<aside class="id-strip">
-  Part of the <span class="w">Intercognix Catalogue</span> — <em>the unknown between the known</em>. New here? <a href="index.html">Begin with the folio</a>. The engine that found these is now open — <a href="https://app.intercognix.com/">request access</a>.
-</aside>
+<aside class="id-strip">The working record of the Discovery Engine. Every entry remains a candidate until scrutiny says otherwise.</aside>
 
 <div class="titleblock">
   <p class="cat-line">the working record of the unknown between the known</p>
@@ -321,6 +326,13 @@
 <!-- THE HALLS REPRESENTED — drawn by script from the data-cat attributes
      on the rows below. Nothing here needs editing when a specimen is
      added; see the PALETTE note in the stylesheet. -->
+<div class="consult">
+  <label for="q">Consult the index:</label>
+  <input id="q" type="search" placeholder="a number, a title, a discipline…" autocomplete="off">
+</div>
+<p class="count" id="count"></p>
+<p class="filter-note" id="filterNote" hidden></p>
+
 <section class="tally" id="tally" hidden>
   <div class="tally-inner">
     <figure>
@@ -332,11 +344,7 @@
   <p class="tally-note" id="tallyNote"></p>
 </section>
 
-<div class="consult">
-  <label for="q">Consult the index:</label>
-  <input id="q" type="search" placeholder="a number, a title, a discipline…" autocomplete="off">
-</div>
-<p class="count" id="count"></p>
+
 
 <main class="catalogue" id="catalogue">
 
@@ -360,7 +368,7 @@
     <span class="rn">&#8470; 0055</span>
     <span>
       <span class="rt">The Die Known From One Coin</span>
-      <span class="rh">a mint whose dies are counted from the coins that repeat them, the dies seen once measuring what is not yet found &#215; a pipeline whose repeated targets are called herding and whose targets pursued once are called novelty</span>
+      <span class="rh">Numismatics × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -371,7 +379,7 @@
     <span class="rn">&#8470; 0054</span>
     <span>
       <span class="rt">The Pace Every Context Keeps</span>
-      <span class="rh">a new construction that gains in every kind of sentence at one rate, because one grammar is changing &#215; a drug mechanism counted into every tumour, where nobody has asked whether it entered them at one rate</span>
+      <span class="rh">Historical syntax × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -382,7 +390,7 @@
     <span class="rn">&#8470; 0053</span>
     <span>
       <span class="rt">The Path That Misses the Origin</span>
-      <span class="rh">a rock demagnetised in steps, where the path and not the remainder says what lies beneath &#215; a drug withdrawn for two weeks, where the remainder on a summed scale is all that was read</span>
+      <span class="rh">Palaeomagnetism × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -393,7 +401,7 @@
     <span class="rn">&#8470; 0052</span>
     <span>
       <span class="rt">The Failure That Only Came Sooner</span>
-      <span class="rh">a birth rate that fell while births were only being postponed &#215; a success rate that falls while failures are only being stopped sooner</span>
+      <span class="rh">Demography × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -404,7 +412,7 @@
     <span class="rn">&#8470; 0051</span>
     <span>
       <span class="rt">The Application That May Be Made Again</span>
-      <span class="rh">a refusal that precludes no further application, against a grant that is final and unappealable &#215; an eligibility marker that may be tested again after every negative result, where one positive at any attempt confers the status for good</span>
+      <span class="rh">Law × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -415,7 +423,7 @@
     <span class="rn">&#8470; 0050</span>
     <span>
       <span class="rt">The Test That Takes Them in Turn</span>
-      <span class="rh">a staged computation whose error is set by the commutator between the mechanisms it took in turn &#215; a dissolution test that takes stomach and intestine in sequence on a dose subject to both at once</span>
+      <span class="rh">Numerical analysis × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -426,7 +434,7 @@
     <span class="rn">&#8470; 0049</span>
     <span>
       <span class="rt">The Heat No Later Step Undoes</span>
-      <span class="rh">a fabrication flow that must descend in temperature because nothing later restores a tolerance already spent &#215; a series optimised potency-first and locked out of the properties it left until last</span>
+      <span class="rh">Semiconductor process integration × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -437,7 +445,7 @@
     <span class="rn">&#8470; 0048</span>
     <span>
       <span class="rt">The Count the Catalogue Cannot Give</span>
-      <span class="rh">a set whose fairness is measured by choosers who witnessed nothing &#215; a screening hit quoted against a deck of a million compounds</span>
+      <span class="rh">Psychology of identification evidence × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -448,7 +456,7 @@
     <span class="rn">&#8470; 0047</span>
     <span>
       <span class="rt">The Tie No Sweetening Breaks</span>
-      <span class="rh">two options a small improvement fails to order, in a dispute no thought experiment can settle &#215; two compounds a scorecard ranks through exchange rates nobody has measured</span>
+      <span class="rh">Philosophy × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -459,7 +467,7 @@
     <span class="rn">&#8470; 0046</span>
     <span>
       <span class="rt">The Axiom the Theorem Gives Back</span>
-      <span class="rh">a theorem that proves back the axiom it was proved from, inside a base too weak to prove either &#215; a target called required on the strength of removing it from a background chosen for robustness</span>
+      <span class="rh">Mathematical logic × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -470,7 +478,7 @@
     <span class="rn">&#8470; 0045</span>
     <span>
       <span class="rt">The Point That Does Not Move</span>
-      <span class="rh">a wavelength at which every spectrum agrees because only a proportion is changing &#215; a responder&#8217;s line that is the drug&#8217;s own where the arms share a crossing and a custom where they do not</span>
+      <span class="rh">Physical chemistry × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -481,7 +489,7 @@
     <span class="rn">&#8470; 0044</span>
     <span>
       <span class="rt">The Error That Balances</span>
-      <span class="rh">a ledger that adds up and is wrong by any amount you please &#215; a readout that is a sum, blind to whatever cancels inside it</span>
+      <span class="rh">Accounting × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -492,7 +500,7 @@
     <span class="rn">&#8470; 0043</span>
     <span>
       <span class="rt">The Finding That Cannot Cross</span>
-      <span class="rh">a man surrendered only for what both states have an offence for, and triable only for that &#215; a safety finding that reaches the clinic only if the clinic&#8217;s vocabulary has a word for it</span>
+      <span class="rh">Law × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -503,7 +511,7 @@
     <span class="rn">&#8470; 0042</span>
     <span>
       <span class="rt">The Edge Every Latecomer Has</span>
-      <span class="rh">a sequence whose new bests thin on a schedule no source can alter &#215; a drug class whose every latecomer can claim an edge and almost none the lead</span>
+      <span class="rh">Probability × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -514,7 +522,7 @@
     <span class="rn">&#8470; 0041</span>
     <span>
       <span class="rt">The Limit That Patience Cannot Pass</span>
-      <span class="rh">a telescope whose faint floor is laid by the very sources it was built to count &#215; a pooled screening well whose background may be the compounds it has already written off</span>
+      <span class="rh">Survey astronomy × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -525,7 +533,7 @@
     <span class="rn">&#8470; 0040</span>
     <span>
       <span class="rt">The Table That Chose the Champion</span>
-      <span class="rh">a scoring table whose curvature picks the specialist or the all-rounder before the race &#215; a disease index that prices a new drug by extrapolation beyond the patients it was fitted on</span>
+      <span class="rh">Athletics × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -536,7 +544,7 @@
     <span class="rn">&#8470; 0039</span>
     <span>
       <span class="rt">The Judgment That Never Reached the Question</span>
-      <span class="rh">a court that lets a defeat close only what it actually decided &#215; a target class emptied by a trial that never reached the mechanism</span>
+      <span class="rh">Law × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -547,7 +555,7 @@
     <span class="rn">&#8470; 0038</span>
     <span>
       <span class="rt">The Ground That Fills In Behind You</span>
-      <span class="rh">a cave whose clearing party is fixed by the width of the map &#215; a disease that refills the refuges a regimen stops holding</span>
+      <span class="rh">Combinatorics × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -558,7 +566,7 @@
     <span class="rn">№ 0037</span>
     <span>
       <span class="rt">The Clock That Starts When It Stops</span>
-      <span class="rh">a mineral that dates the moment it stopped listening × a patient's markers that report the past at lags nobody converts</span>
+      <span class="rh">Geochronology × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -569,7 +577,7 @@
     <span class="rn">№ 0036</span>
     <span>
       <span class="rt">The Seam the Picture Already Had</span>
-      <span class="rh">a wall painted in days, its joins cut along the contours × a release curve assembled from populations made apart</span>
+      <span class="rh">Wall painting technique and conservation × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -580,7 +588,7 @@
     <span class="rn">№ 0035</span>
     <span>
       <span class="rt">The Class the Examples Draw</span>
-      <span class="rh">general words that reach as far as the list before them × a drug approved for any tumour on the strength of the tumours it was tried in</span>
+      <span class="rh">Statutory interpretation × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -591,7 +599,7 @@
     <span class="rn">№ 0034</span>
     <span>
       <span class="rt">The Delay That Looks Like Death</span>
-      <span class="rh">a partner that may have crashed or may be slow × a programme that may be dead or may be late</span>
+      <span class="rh">Distributed computing × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -602,7 +610,7 @@
     <span class="rn">№ 0033</span>
     <span>
       <span class="rt">The Lead That Closes From Behind</span>
-      <span class="rh">a gain the untreated catch up with × a drug effect that fades because the body mends</span>
+      <span class="rh">Education economics × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -613,7 +621,7 @@
     <span class="rn">№ 0032</span>
     <span>
       <span class="rt">The Ore the Bottleneck Decides</span>
-      <span class="rh">a cut-off set by the bottleneck, not the rock × a cutpoint set by the trial, not the marker</span>
+      <span class="rh">Mining engineering × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -624,7 +632,7 @@
     <span class="rn">№ 0031</span>
     <span>
       <span class="rt">The Harm That Changed Hands</span>
-      <span class="rh">an injury a remedy would not undo × a cause a drug arrives too late to hold</span>
+      <span class="rh">Constitutional law × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -635,7 +643,7 @@
     <span class="rn">№ 0030</span>
     <span>
       <span class="rt">The Word That Forgets the Start</span>
-      <span class="rh">a sequence that resets a machine unseen × a washout that may reset nothing</span>
+      <span class="rh">Automata theory × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -646,7 +654,7 @@
     <span class="rn">№ 0029</span>
     <span>
       <span class="rt">The Sound That Never Changed a Word</span>
-      <span class="rh">a sound that never told two words apart × a subtype no treatment has told apart</span>
+      <span class="rh">Phonology × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -657,7 +665,7 @@
     <span class="rn">№ 0028</span>
     <span>
       <span class="rt">The Ring That Nothing Stressed</span>
-      <span class="rh">a tree too sheltered to date × a target a population cannot vary</span>
+      <span class="rh">Dendrochronology × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -668,7 +676,7 @@
     <span class="rn">№ 0027</span>
     <span>
       <span class="rt">The Match That Depends on the Light</span>
-      <span class="rh">a colour match under one lamp × two compounds matched on one panel</span>
+      <span class="rh">Colour science × Drug discovery</span>
     </span>
     <span class="rs">unvalidated</span>
   </a>
@@ -969,11 +977,12 @@
 <footer class="site-colophon">
   <p class="tag"><span class="w">Intercognix</span> — <em>the unknown between the known.</em></p>
   <p class="legal">Coined by Jay Gontu · © 2026 Intercognix · Every specimen remains a candidate until validated.</p>
-  <p class="f-links">
+    <p class="f-links">
     <a href="index.html">The folio</a>
-    <a href="specimens.html">The Intercognix Catalogue</a>
+    <a href="specimens.html">Examples</a>
     <a href="index.html#conversation">The conversation</a>
-    <a href="https://app.intercognix.com/">Run an expedition</a>
+    <a href="contact.html">Contact</a>
+    <a href="https://app.intercognix.com/request">Request access</a>
   </p>
 </footer>
 
@@ -989,19 +998,27 @@
       : shown + ' of ' + total + ' specimens shown';
   }
 
+  let family = '';
   function filter(){
     const terms = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     let shown = 0;
     const all = rows();
     all.forEach(r => {
       const hay = (r.dataset.s || '') + ' ' + r.textContent.toLowerCase();
-      const hit = terms.every(t => hay.includes(t));
+      const cats = (r.dataset.cat || '').split(/\s+/);
+      const hit = terms.every(t => hay.includes(t)) && (!family || cats.includes(family));
       r.style.display = hit ? '' : 'none';
       if (hit) shown++;
     });
     cat.classList.toggle('no-match', shown === 0);
     updateCount(shown, all.length);
+    const note = document.getElementById('filterNote');
+    if (note){
+      note.hidden = !family;
+      note.textContent = family ? 'Showing specimens whose halls include this family. Choose the family again to clear.' : '';
+    }
   }
+  window.intercognixFilter = { setFamily(next){ family = family === next ? '' : next; filter(); }, current(){ return family; } };
 
   q.addEventListener('input', filter);
   updateCount(rows().length, rows().length);
@@ -1084,12 +1101,21 @@
     var html = '<p class="lg-head">The halls represented</p>';
     present.forEach(function(f){
       var n = count[f[0]];
-      html += '<p class="lg-item">' +
+      html += '<button type="button" class="lg-item" data-family="' + f[0] + '" aria-pressed="false">' +
               '<span class="lg-sw" style="background:' + f[2] + '"></span>' +
               '<span class="lg-name">' + f[1] + '</span>' +
-              '<span class="lg-n">' + n + ' · ' + pct(n) + '%</span></p>';
+              '<span class="lg-n">' + n + ' · ' + pct(n) + '%</span></button>';
     });
     leg.innerHTML = html;
+    leg.querySelectorAll('button[data-family]').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        if (window.intercognixFilter) window.intercognixFilter.setFamily(btn.getAttribute('data-family'));
+        var current = window.intercognixFilter ? window.intercognixFilter.current() : '';
+        leg.querySelectorAll('button[data-family]').forEach(function(other){
+          other.setAttribute('aria-pressed', other.getAttribute('data-family') === current ? 'true' : 'false');
+        });
+      });
+    });
 
     var summary = halls + ' hall' + (halls === 1 ? '' : 's') + ' drawn on across ' +
                   specimens + ' specimen' + (specimens === 1 ? '' : 's') +
