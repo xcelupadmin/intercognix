@@ -3,21 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Intercognix — The Discovery Engine</title>
-<meta name="description" content="Intercognix is the Discovery Engine: it searches deliberately distant fields for a mechanism that fits a stuck problem, then has an independent reviewer try to break it. Research beta for researchers, university partners, and R&amp;D teams.">
+<title>Intercognix — The Unknown Between the Known</title>
+<meta name="description" content="Being an account of a territory that appears on no map — the space between things humanity has already written down — and of the word coined to name what is found there.">
 <link rel="canonical" href="https://intercognix.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Intercognix">
-<meta property="og:title" content="Intercognix — The Discovery Engine">
-<meta property="og:description" content="Don't wait for serendipity. Invite it. Cross-domain discovery for researchers, university partners, and R&amp;D teams.">
+<meta property="og:title" content="Intercognix — The Unknown Between the Known">
+<meta property="og:description" content="The unknown between the known. A folio on the corridors between things already written down.">
 <meta property="og:url" content="https://intercognix.com/">
 <meta property="og:image" content="https://intercognix.com/intercognix-overview-poster.jpg?v=3">
 <meta property="og:image:alt" content="Title card for the conversation The Untapped Potential of Human Knowledge.">
 <meta property="og:image:width" content="1920">
 <meta property="og:image:height" content="1080">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Intercognix — The Discovery Engine">
-<meta name="twitter:description" content="Don't wait for serendipity. Invite it. Cross-domain discovery for researchers, university partners, and R&amp;D teams.">
+<meta name="twitter:title" content="Intercognix — The Unknown Between the Known">
+<meta name="twitter:description" content="The unknown between the known. A folio on the corridors between things already written down.">
 <meta name="twitter:image" content="https://intercognix.com/intercognix-overview-poster.jpg?v=3">
 <meta name="theme-color" content="#efe6d0">
 <script type="application/ld+json">
@@ -26,9 +26,9 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "name": "Intercognix — The Discovery Engine",
+      "name": "Intercognix",
       "url": "https://intercognix.com/",
-      "description": "The Discovery Engine searches deliberately distant fields for a mechanism that fits an unsolved problem, then has an independent reviewer try to break it."
+      "description": "The unknown between the known — a folio on candidate insights discoverable through relationships among independently known things."
     },
     {
       "@type": "DefinedTerm",
@@ -118,16 +118,17 @@
     font-weight:400;
     font-size:clamp(2.15rem,5.4vw,3.7rem);
     line-height:1.05;
-    max-width:14ch;
+    max-width:16ch;
     margin-top:.35rem;
   }
-  .titlepage .dek{
-    margin-top:.75rem;max-width:46ch;
-    font-size:1.08rem;
+  .titlepage .subtitle{
+    margin-top:.75rem;max-width:48ch;
+    font-size:clamp(1.02rem,1.6vw,1.18rem);
+    font-style:italic;color:var(--ink-faded);
   }
-  .titlepage .audience{
-    margin-top:.45rem;max-width:46ch;
-    color:var(--ink-faded);font-style:italic;
+  .titlepage .hint{
+    margin-top:.55rem;max-width:46ch;
+    font-size:1.02rem;
   }
   .opening-actions{
     margin-top:1rem;
@@ -138,6 +139,17 @@
     border-top:3px double var(--rule);
     display:inline-block;
     font-size:.88rem;color:var(--ink-faded);
+  }
+  @media(max-width:780px){
+    .imprint{display:none}
+    .titlepage .subtitle{margin-top:.55rem}
+  }
+  @media(max-width:400px){
+    .titlepage{padding-top:.7rem;padding-bottom:.55rem}
+    .titlepage h1{font-size:1.82rem}
+    .titlepage .subtitle{font-size:.98rem;line-height:1.45;margin-top:.4rem}
+    .titlepage .hint{font-size:.98rem;margin-top:.4rem}
+    .opening-actions{margin-top:.55rem}
   }
 
   section{
@@ -320,27 +332,26 @@
 <header class="running-head">
   <a class="mark" href="index.html"><img src="intercognix-mark.png" width="173" height="96" alt="">Intercognix</a>
   <nav aria-label="Site">
-    <a href="how-it-works.html">How it works</a>
-    <a href="specimens.html">Examples</a>
-    <a href="#conversation">The conversation</a>
-    <a href="about.html">About</a>
-    <a href="partners.html">Partners</a>
-    <a href="contact.html">Contact</a>
-    <a class="nav-cta" href="https://app.intercognix.com/request">Request access</a>
+    <a href="how-it-works.html">the method</a>
+    <a href="specimens.html">specimens</a>
+    <a href="#conversation">the conversation</a>
+    <a href="about.html">the author</a>
+    <a href="partners.html">partners</a>
+    <a href="contact.html">correspondence</a>
+    <a class="nav-cta" href="https://app.intercognix.com/request">Run an expedition</a>
   </nav>
 </header>
 
 <main id="top">
   <div class="titlepage">
-    <p class="kicker">The Unknown Between the Known · Folio the First, anno 2026</p>
-    <h1>Don't wait for serendipity. Invite&nbsp;it.</h1>
-    <p class="dek">Intercognix is the Discovery Engine. It searches deliberately distant fields for a mechanism that fits a stuck problem, then has an independent reviewer try to break it.</p>
-    <p class="audience">For researchers, university partners, and R&amp;D teams. Access is granted to researchers.</p>
+    <p class="kicker">Folio the First · anno 2026</p>
+    <h1>The Unknown Between the&nbsp;Known</h1>
+    <p class="subtitle">Being an account of a territory that appears on no map — the space between things humanity has already written down — and of the word coined to name what is found there.</p>
+    <p class="hint">Intercognix finds candidate insights in the relationships among things already known.</p>
     <p class="opening-actions">
-      <a class="btn" href="https://app.intercognix.com/request">Request access</a>
-      <a class="btn-quiet" href="#examples">See example hypotheses</a>
+      <a class="btn" href="https://app.intercognix.com/request">Run an expedition</a>
     </p>
-    <p class="imprint sc">intercognix.com · the Discovery Engine · research beta</p>
+    <p class="imprint sc">intercognix.com · a folio in one part</p>
   </div>
 
   <figure class="plate plate-video" id="conversation">
@@ -364,28 +375,28 @@
   </figure>
 
   <section class="steps-home" id="how">
-    <h2><span class="numeral">I.</span>How it works</h2>
-    <p class="phase-line">Every field considered · a few searched · fewer survive the attack</p>
+    <h2><span class="numeral">I.</span>The method</h2>
+    <p class="phase-line">An expedition begins where the work has stopped.</p>
     <div class="step-grid">
       <article class="step-card">
-        <h3>Bring a stuck problem</h3>
-        <p>An expedition begins with what is unresolved, not with a hypothesis waiting for support.</p>
+        <h3>Where the work has stopped</h3>
+        <p>A problem stated as unresolved phenomena, rather than as a hypothesis waiting for support.</p>
       </article>
       <article class="step-card">
-        <h3>Search distant fields</h3>
-        <p>The Discovery Engine considers every field, searches a few deliberately distant ones for a mechanism that fits, and carries it back into your terms.</p>
+        <h3>The bridges</h3>
+        <p>The engine reads across domains that have never cited one another, and proposes the bridges.</p>
       </article>
       <article class="step-card">
-        <h3>Try to break what returns</h3>
-        <p>An independent reviewer attacks each candidate. What survives carries a measurable variable, a decisive test, and the observation that would kill it.</p>
+        <h3>The attack</h3>
+        <p>Each candidate is met with the prior art, the evidence, and the experiment that would break it.</p>
       </article>
     </div>
-    <p class="more"><a href="how-it-works.html">Read how the Discovery Engine works</a></p>
+    <p class="more"><a href="how-it-works.html">Read the method</a></p>
   </section>
 
   <section class="cards" id="examples">
-    <h2><span class="numeral">II.</span>Example hypotheses</h2>
-    <p class="phase-line" id="specimens">Each specimen is a candidate, not a finding. The complete catalogue is kept separately.</p>
+    <h2><span class="numeral">II.</span>The specimens</h2>
+    <p class="phase-line" id="specimens">Each specimen is entered with its two halls, its bridge, and the test that could break it. Every entry remains a candidate until scrutiny says otherwise.</p>
     <div class="card-grid">
       <a class="hyp-card" href="intercognix-0055.html">
         <p class="fields">Numismatics × Drug discovery</p>
@@ -428,34 +439,31 @@
   </section>
 
   <section class="offer" id="engine">
-    <h2><span class="numeral">III.</span>Who it is for</h2>
+    <h2><span class="numeral">III.</span>The engine</h2>
     <div class="offer-box">
-      <p>Access is granted to researchers. The Discovery Engine is in beta and in active development; the people running expeditions now are shaping what it becomes.</p>
-      <p>Beta access is free. Nothing is charged for research use while the engine is in beta. Research beta access is currently provided at no charge.</p>
-      <p>Your <b>research, data, results, discoveries, and inventions remain yours.</b> The hypotheses an expedition produces are yours — to test, to discuss, to put in a grant, to publish.</p>
-      <p>What is asked in return:</p>
-      <ul>
-        <li>Put the result under real scrutiny. If you investigate something Intercognix surfaces, share what happened — what held up, what failed, what was already known, and what the engine may have missed.</li>
-        <li>Credit Intercognix where it meaningfully contributes, in the form appropriate to the venue.</li>
-      </ul>
-      <p>Not a summary. Not an answer. A proposal you can test — or discard in an afternoon.</p>
-      <p><a class="btn" href="https://app.intercognix.com/request">Request access</a></p>
+      <p class="sc">Now open · research beta</p>
+      <p>The instrument that found the specimens is now running, and it will take your problem instead of ours.</p>
+      <p>Bring a problem that refuses to move. What the engine produces is not an answer. It is something to examine. Then comes the part that matters: try to break it.</p>
+      <p>Research beta access is currently provided at no charge. Your research, data, results, discoveries, and inventions remain yours. What is asked in return is scrutiny of what was surfaced, and credit where Intercognix meaningfully contributes.</p>
+      <p><a class="btn" href="https://app.intercognix.com/request">Run an expedition</a></p>
     </div>
   </section>
 
   <section id="idea">
     <div class="folio">
-      <h2><span class="numeral">IV.</span>The idea</h2>
+      <h2><span class="numeral">IV.</span>The library without corridors</h2>
       <p class="margin-note">every fact is known; the relationships were never built</p>
-      <p class="main">Picture everything humanity has written as one vast library, each discipline in its own hall. What the library does not contain is corridors. In 1986 Don Swanson read two medical literatures that had never cited each other — dietary fish oil, and Raynaud’s phenomenon — and found a connection later clinical investigation supported.<sup class="fn">1</sup> The clues sat between literatures that had barely spoken.</p>
+      <p class="main">Picture everything humanity has written as one vast library. Medicine in one wing, physics in another; history, law, finance and literature each in its own hall. What the library does not contain is corridors. A historian rarely reads an obscure pharmacology paper. No single mind has ever stood in two halls at once.</p>
+      <p class="margin-note">cf. Swanson, 1986<sup class="fn">1</sup> — fish oil &amp; Raynaud’s</p>
+      <p class="main">That such corridors exist is not conjecture. In the 1980s Don Swanson examined two bodies of medical literature that had developed independently — dietary fish oil, and Raynaud’s phenomenon. Neither contained an answer. Considered together, they suggested a connection nobody had recognized, one that later clinical investigation supported.<sup class="fn">1</sup> The clues sat between literatures that had barely spoken.</p>
       <p class="margin-note" id="word">there was no word for X</p>
-      <p class="main">A is known. B is known. The bridge implies something else, X, which was never stored in either hall. What do we call X before anyone has proven it?</p>
+      <p class="main">A is known. B is known. Nothing individually is new. The bridge implies something else: X, never stored in either hall. What do we call X before anyone has proven it? There was no word for that. So one was coined.</p>
       <div class="catalog-card">
         <div class="term">Intercognix</div>
         <p class="etym"><span class="sc">inter</span>, between · <span class="sc">cogni</span>, knowing · <span class="sc">x</span>, the unknown</p>
         <p><b>n.</b> A candidate insight discoverable through previously unrecognized relationships among independently known things.</p>
       </div>
-      <p class="main">The longer account — the library, the shape of a bridge, and why a prompt alone is not the method — is kept in <a href="how-it-works.html">How it works</a> and <a href="about.html">About</a>.</p>
+      <p class="main"><em>What is in there that nobody knows to ask about?</em></p>
     </div>
   </section>
 
@@ -470,13 +478,13 @@
   </figure>
 
   <section class="about-strip" id="about">
-    <h2><span class="numeral">V.</span>About and contact</h2>
-    <p>Intercognix was coined by Jay Gontu, founder of Intercognix, in 2026. This folio is the public record of the idea; the Discovery Engine is the instrument that searches for it.</p>
-    <p>Write to <a href="mailto:connect@intercognix.com">connect@intercognix.com</a>, or read <a href="about.html">About</a>, <a href="partners.html">Partners</a>, and <a href="contact.html">Contact</a>.</p>
+    <h2><span class="numeral">V.</span>The author</h2>
+    <p>Intercognix was coined by Jay Gontu, 2026. This folio is its record.</p>
+    <p>A note may be sent to <a href="mailto:connect@intercognix.com">connect@intercognix.com</a>. The longer account of the author is kept with <a href="about.html">the author</a>; universities and R&amp;D teams may write as <a href="partners.html">partners</a>; correspondence is gathered at <a href="contact.html">correspondence</a>.</p>
   </section>
 </main>
 
-<aside class="circulate" data-share-text="Don't wait for serendipity. Invite it. Intercognix — the Discovery Engine.">
+<aside class="circulate" data-share-text="There is a territory no one has ever visited. It sits between things we already know. Intercognix — the unknown between the known.">
   <span class="c-label">Circulate this:</span>
   <span class="share-bit"><a data-net="linkedin" target="_blank" rel="noopener" href="#">LinkedIn</a></span>
   <span class="share-bit"><a data-net="x" target="_blank" rel="noopener" href="#">X</a></span>
@@ -495,10 +503,10 @@
     <p><span class="coined">Intercognix was coined by Jay Gontu, 2026.</span> This folio is its record.</p>
     <p>© 2026 Intercognix · Every specimen remains a candidate until validated.</p>
     <p class="links">
-      <a href="https://app.intercognix.com/request">Request access</a>
-      <a href="specimens.html">Examples</a>
-      <a href="#conversation">The conversation</a>
-      <a href="contact.html">Contact</a>
+      <a href="https://app.intercognix.com/request">Run an expedition</a>
+      <a href="specimens.html">specimens</a>
+      <a href="#conversation">the conversation</a>
+      <a href="contact.html">correspondence</a>
     </p>
   </div>
 </footer>
