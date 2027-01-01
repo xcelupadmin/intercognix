@@ -232,6 +232,35 @@
     .new-year-note{padding-top:0;padding-bottom:.4rem}
     .new-year-note .ny-slip{padding:.45rem 0 .5rem}
   }
+  @media(min-width:1100px){
+    .opening{position:relative}
+    .new-year-note{
+      position:absolute;
+      top:clamp(2.4rem,5.2vh,3.4rem);
+      left:calc((100% - 64rem) / 2 + clamp(1.25rem,4vw,2.5rem) + 28rem);
+      right:calc((100% - 64rem) / 2 + clamp(1.25rem,4vw,2.5rem));
+      width:auto;max-width:none;margin:0;padding:0;
+    }
+    .new-year-note .ny-slip{
+      max-width:none;
+      background:#f6efdc;
+      border:1px solid var(--rule);
+      border-left:3px solid var(--gold);
+      box-shadow:2px 3px 0 rgba(43,33,23,.10);
+      padding:1.15rem 1.3rem 1.2rem;
+    }
+    .new-year-note .ny-kicker{font-size:.9rem}
+    .new-year-note blockquote{margin-top:.55rem}
+    .new-year-note blockquote p{
+      font-size:1.18rem;line-height:1.42;max-width:none;
+    }
+    .new-year-note blockquote footer{font-size:.95rem;margin-top:.3rem}
+    .new-year-note .ny-mark{margin:.6rem 0 .5rem;width:5.1rem;height:.95rem}
+    .new-year-note .ny-body{
+      max-width:none;font-size:1.08rem;line-height:1.52;
+    }
+    .new-year-note .ny-close{margin-top:.5rem;font-size:1.05rem}
+  }
 
   /* ---------- folio sections: margin + main ---------- */
   section{
@@ -667,6 +696,7 @@
 <main id="top">
 
   <!-- TITLE PAGE -->
+  <div class="opening">
   <div class="titlepage">
     <img class="device" src="intercognix-mark-2x.png" width="345" height="192" alt="">
     <p class="catalogue-no">Folio the First · anno 2026</p>
@@ -711,6 +741,7 @@
       if (today >= cutoff) note.remove();
     })();
   </script>
+  </div>
 
   <!-- PLATE I: A CONVERSATION -->
   <figure class="plate plate-video" id="conversation">
