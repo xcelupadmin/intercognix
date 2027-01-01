@@ -186,6 +186,82 @@
     .opening-actions{margin-top:.55rem}
   }
 
+  /* ---------- a dated slip for the new year ---------- */
+  .new-year-note{
+    max-width:64rem;margin:0 auto;
+    padding:.15rem clamp(1.25rem,4vw,2.5rem) .85rem;
+  }
+  .new-year-note .ny-slip{
+    max-width:38rem;
+    border-top:1px solid var(--rule);
+    border-bottom:1px solid var(--rule-soft);
+    padding:.7rem 0 .75rem;
+  }
+  .new-year-note .ny-kicker{
+    font-size:.82rem;color:var(--red-ink);
+    letter-spacing:.08em;
+  }
+  .new-year-note blockquote{
+    margin:.4rem 0 0;
+  }
+  .new-year-note blockquote p{
+    font-style:italic;font-size:1.02rem;line-height:1.45;
+    max-width:42ch;
+  }
+  .new-year-note blockquote footer{
+    margin-top:.2rem;font-size:.88rem;color:var(--ink-faded);
+  }
+  .new-year-note .ny-mark{
+    display:block;margin:.45rem 0 .35rem;
+    width:4.6rem;height:.85rem;
+  }
+  .new-year-note .ny-body{
+    margin:0;max-width:52ch;
+    font-size:.98rem;line-height:1.5;
+  }
+  .new-year-note .ny-close{
+    margin:.35rem 0 0;
+    font-style:italic;color:var(--ink-faded);font-size:.98rem;
+  }
+  @media(max-width:780px){
+    .new-year-note{padding-bottom:.55rem}
+    .new-year-note .ny-slip{padding:.55rem 0 .6rem}
+    .new-year-note blockquote p,.new-year-note .ny-body,.new-year-note .ny-close{font-size:.95rem}
+  }
+  @media(max-width:400px){
+    .new-year-note{padding-top:0;padding-bottom:.4rem}
+    .new-year-note .ny-slip{padding:.45rem 0 .5rem}
+  }
+  @media(min-width:1100px){
+    .opening{position:relative}
+    .new-year-note{
+      position:absolute;
+      top:clamp(2.4rem,5.2vh,3.4rem);
+      left:calc((100% - 64rem) / 2 + clamp(1.25rem,4vw,2.5rem) + 28rem);
+      right:calc((100% - 64rem) / 2 + clamp(1.25rem,4vw,2.5rem));
+      width:auto;max-width:none;margin:0;padding:0;
+    }
+    .new-year-note .ny-slip{
+      max-width:none;
+      background:#f6efdc;
+      border:1px solid var(--rule);
+      border-left:3px solid var(--gold);
+      box-shadow:2px 3px 0 rgba(43,33,23,.10);
+      padding:1.15rem 1.3rem 1.2rem;
+    }
+    .new-year-note .ny-kicker{font-size:.9rem}
+    .new-year-note blockquote{margin-top:.55rem}
+    .new-year-note blockquote p{
+      font-size:1.18rem;line-height:1.42;max-width:none;
+    }
+    .new-year-note blockquote footer{font-size:.95rem;margin-top:.3rem}
+    .new-year-note .ny-mark{margin:.6rem 0 .5rem;width:5.1rem;height:.95rem}
+    .new-year-note .ny-body{
+      max-width:none;font-size:1.08rem;line-height:1.52;
+    }
+    .new-year-note .ny-close{margin-top:.5rem;font-size:1.05rem}
+  }
+
   /* ---------- folio sections: margin + main ---------- */
   section{
     max-width:64rem;margin:0 auto;
@@ -620,6 +696,7 @@
 <main id="top">
 
   <!-- TITLE PAGE -->
+  <div class="opening">
   <div class="titlepage">
     <img class="device" src="intercognix-mark-2x.png" width="345" height="192" alt="">
     <p class="catalogue-no">Folio the First · anno 2026</p>
@@ -631,6 +708,39 @@
       <a href="https://app.intercognix.com/">Run an expedition</a>
     </p>
     <p class="imprint sc">intercognix.com · a folio in one part</p>
+  </div>
+
+  <!-- A DATED SLIP: the new year -->
+  <aside class="new-year-note" data-until="2027-02-01" aria-label="A note for the new year">
+    <div class="ny-slip">
+      <p class="ny-kicker sc">Happy New Year · 2027</p>
+      <blockquote>
+        <p>“Discovery consists of seeing what everybody has seen and thinking what nobody has thought.”</p>
+        <footer>— Albert Szent-Györgyi</footer>
+      </blockquote>
+      <svg class="ny-mark" viewBox="0 0 74 14" aria-hidden="true" focusable="false">
+        <circle cx="7" cy="7" r="3.1" fill="none" stroke="#a97e1c" stroke-width="1.1"/>
+        <circle cx="67" cy="7" r="3.1" fill="none" stroke="#a97e1c" stroke-width="1.1"/>
+        <path d="M12 8.2 C 26 1.4, 48 1.4, 62 8.2" fill="none" stroke="#c9992f" stroke-width="1.15" stroke-dasharray="1.6 2.4" stroke-linecap="round"/>
+      </svg>
+      <p class="ny-body">A new year opens like a library with its doors unlocked. Everything on the shelves is already known; the unknown still waits in the corridors between them. As 2027 begins, we wish every researcher, every lab, and every curious mind a year of unexpected connections, questions worth asking, and hypotheses bold enough to test.</p>
+      <p class="ny-close">Here’s to the unknown between the known.</p>
+    </div>
+  </aside>
+  <script>
+    (function(){
+      var note = document.querySelector('.new-year-note[data-until]');
+      if (!note) return;
+      var until = note.getAttribute('data-until');
+      if (!until) return;
+      var parts = until.split('-');
+      if (parts.length !== 3) return;
+      var cutoff = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+      var now = new Date();
+      var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      if (today >= cutoff) note.remove();
+    })();
+  </script>
   </div>
 
   <!-- PLATE I: A CONVERSATION -->
